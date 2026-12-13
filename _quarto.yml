@@ -1,0 +1,44 @@
+project:
+  type: website
+
+website:
+  title: astrogewgaw | blog
+  site-url: https://astrogewgaw.com/blog
+  repo-url: https://github.com/astrogewgaw/blog
+  description: Science writing by Ujjwal Panda.
+  open-graph: true
+  twitter-card: true
+  page-navigation: true
+
+  navbar:
+    left:
+      - text: Home
+        href: https://astrogewgaw.com/
+      - text: About
+        href: https://astrogewgaw.com/about.html
+      - text: Research
+        href: https://astrogewgaw.com/research.html
+    right:
+      - icon: rss
+        href: index.xml
+      - text: CV
+        href: https://astrogewgaw.com/files/CV.pdf
+  search:
+    type: overlay
+    location: navbar
+  page-footer:
+    border: false
+    left: "Published with [Quarto](https://quarto.org/) v<?quarto.version?>"
+    right: "© <?year?> [Ujjwal Panda](https://astrogewgaw.com/about.html) | [MIT License](https://astrogewgaw.com/license.html)"
+
+format:
+  html:
+    toc: true
+    theme: theme.scss
+    highlight-style: monokai
+
+filters:
+  - version.lua
+
+execute:
+  freeze: auto

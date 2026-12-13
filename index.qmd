@@ -1,0 +1,14 @@
+---
+title: Blog
+title-block-banner: true
+toc: false
+listing:
+  contents: posts
+  type: default
+  sort: "date desc"
+  categories: true
+  feed: true
+  sort-ui: [date, title]
+  filter-ui: true
+  fields: [date, image, title, subtitle, categories, reading-time]
+---

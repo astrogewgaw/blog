@@ -1,0 +1,6 @@
+---
+title: Page not found
+toc: false
+---
+
+This post seems to have drifted off into space. Try the [blog's front page](https://astrogewgaw.com/blog/) or the [home page](https://astrogewgaw.com/), or use the search above.
