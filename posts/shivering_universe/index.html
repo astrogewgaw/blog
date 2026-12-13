@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Ujjwal Panda">
+<meta name="dcterms.date" content="2019-08-11">
+
+<title>The Shivering Universe – astrogewgaw | blog</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-dark-82e4a9f3dea3297a3e9670ed86c21202.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-ffb3942f7f6f7819f8a907906f04dce6.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<meta property="og:title" content="The Shivering Universe – astrogewgaw | blog">
+<meta property="og:description" content="As galaxies collide, the Universe shivers.">
+<meta property="og:image" content="https://astrogewgaw.com/blog/posts/shivering_universe/pix/featured.jpg">
+<meta property="og:site_name" content="astrogewgaw | blog">
+<meta name="twitter:title" content="The Shivering Universe – astrogewgaw | blog">
+<meta name="twitter:description" content="As galaxies collide, the Universe shivers.">
+<meta name="twitter:image" content="https://astrogewgaw.com/blog/posts/shivering_universe/pix/featured.jpg">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../../index.html">
+    <span class="navbar-title">astrogewgaw | blog</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="https://astrogewgaw.com/"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://astrogewgaw.com/about.html"> 
+<span class="menu-text">About</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://astrogewgaw.com/research.html"> 
+<span class="menu-text">Research</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item compact">
+    <a class="nav-link" href="../../index.xml"> <i class="bi bi-rss" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://astrogewgaw.com/files/CV.pdf"> 
+<span class="menu-text">CV</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+            <div id="quarto-search" class="" title="Search"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+        
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">The Shivering Universe</h1>
+<p class="subtitle lead">As galaxies collide, the Universe shivers.</p>
+  <div class="quarto-categories">
+    <div class="quarto-category">Physics</div>
+    <div class="quarto-category">Pulsars</div>
+    <div class="quarto-category">Radio Astronomy</div>
+    <div class="quarto-category">Gravitational Waves</div>
+  </div>
+  </div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Ujjwal Panda </p>
+          </div>
+  </div>
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">August 11, 2019</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div style="text-align: justify">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="pix/featured.jpg" class="preview-image img-fluid figure-img"></p>
+<figcaption>A <strong>pulsar timing array</strong>, or <strong>PTA</strong>.</figcaption>
+</figure>
+</div>
+<p>On the morning of September 14th, 2015, two LIGO observatories, one in Hanford and the other in Livingston, detected the gravitational waves from the merger of two massive black holes. Labelled GW150914 (the numbers correspond to the date of discovery), this detection changed the face of astronomy forever. No longer were astronomers dependent on electromagnetic radiation to peer into the mysteries of the cosmos. Now, they could feel it shiver, as neutron stars, black holes and galaxies merged, tore each other apart and became one. Soon, scientists realised that they could use the very Universe itself as an interferometer, for it had already given us the tools: pulsars. Recall that pulsars are characterised by their period, <span class="math inline">\(\mathbf{P}\)</span> and period derivative, <span class="math inline">\(\mathbf{\dot P}\)</span>, which we plot in a <span class="math inline">\(\mathbf{P - \dot P}\)</span> diagram. Pulsars with low <span class="math inline">\(\mathbf{P}\)</span> and <span class="math inline">\(\mathbf{\dot P}\)</span> are known as <strong>millisecond pulsars</strong> (<strong>MSPs</strong>); due to the low values of both parameters, they are very <em>stable</em> rotators, with their spin having the same precision as atomic clocks. In other words, pulsars are clocks! But how do we use these (very precise) clocks to detect gravitational waves?</p>
+<blockquote class="blockquote">
+<p>pulsar timing – n.&nbsp;the unambiguous accounting of each and every rotation of a neutron star</p>
+</blockquote>
+<p>Pulsars are detected through their radio emission; each time their beam(s) crosses the line of sight between them and Earth, our radio telescopes detect a pulse. But often, these pulses are buried in noise; those random wiggles that you often see in real data (or the black and white freckles on the TV screen when the cable is out). And to recover the pulse, the data is often cut into segments of time equal to the pulsar period, and then added together; this process (if you read my previous articles) is known as folding. After folding, we have an average profile of the pulse; if the pulsar is a clock, this is our tick, heard back on Earth. We hear the ticks, make a model that can replicate those ticks and then predict the arrivals of later ticks, hoping that we have maintained <strong>phase connection</strong> (more on that in a minute). This is the process of pulsar timing; we are trying to account for every rotation the neutron star makes. The model we created is called a timing solution; the more data we have, the better this model will be. But I have glossed over something very important: what is meant by “<strong><em>phase connection</em></strong>“?</p>
+<p>Lets think of a real-life example of phase connection: you are preparing for an exam. You have not slept the whole night and are barely keeping up with what’s going on in the book. Suddenly, you fall asleep and then wake up after a while, frantic, looking for your phone as if your life depended on it so that you can check the time. Why is that? When you were awake, you could account for the passing of every minute as you studied; think of those minutes as the rotations, the ticks of the pulsar. When you suddenly slept and woke up, you lost track of time; in other words, you lost phase connection! You could no longer account for every minute. For all you knew, you might have missed the test itself! That’s what phase connection implies: are you still in step with the ticks? Did you miss any? If everything goes as it should, you probably didn’t, and your timing solution is good to go.</p>
+<div id="cell-fig-avg-profs" class="cell" data-execution_count="1">
+<div class="cell-output cell-output-display">
+<div id="fig-avg-profs" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-avg-profs-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="index_files/figure-html/fig-avg-profs-output-1.png" width="589" height="567" class="figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-avg-profs-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;1: The average profile of PSR J1915+1606, at a frequency of <span class="math inline">\(\nu = 1560\)</span> MHz. PSR J1916+1606 is the famous Hulse-Taylor. Data taken from <a href="http://www.epta.eu.org/epndb"><strong>the EPN’s Database of Pulsar Profiles</strong></a>.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>Each tick you hear is known as a <strong>time-of-arrival</strong> (<strong>TOA</strong>) measurement. But if you actually want to time a pulsar, you would want to be present at the pulsar’s location itself. Why is that? If you recall, the <em>interstellar medium</em> (ISM), being a plasma, <em>disperses</em> the pulsar signal, adding to your problems. The pulsar itself could be moving (particularly since most MSPs are in binary systems). And the Earth moves around the Sun, and the Sun moves around the galaxy and so on. All these movements (and dispersion) add time delays to your TOAs. That is, you don’t really hear the tick when you should; it is a little late and, for a clock that is supposed to be as precise as an atomic clock, even a few micro- or milliseconds of delay is bad. TOAs are, after all, merely proxies for what you actually want to measure: the passage of time of a single, fixed point on a neutron star.</p>
+<p>To convert your proxies into what you really want, you calculate and get rid of each of those time delays, one by one. In the end, what you obtain is a <strong>residual</strong>: (your prediction of the tick) – (when the tick actually arrived). These timing residuals should, ideally, be like <em>white noise</em>: completely random, with amplitudes that are independent of frequency (what is known as a <em>flat</em> power spectrum). If you messed up, your residuals would look very different, as the figure below shoaws.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="pix/Residual_Mistakes.png" class="img-fluid figure-img"></p>
+<figcaption>While the timing residual at the top represents a good timing solution, the other show patterns characteristic of errors introduced through: 1. period derivative (also called spin down rate), 2. RA and DEC (the coordinates of the pulsar in space), 3. Proper motion of the pulsar and 4. A planet of the same size and mass as Mars orbiting the pulsar. Taken from the Essential Radio Astronomy course hosted by the National Radio Astronomy Observatory (NRAO) here.</figcaption>
+</figure>
+</div>
+<p>Timing models can be very precise, with values that are good to up 10s of decimal places (see below). But I have still not answered the second question: how do you use these ultra-precise clocks to detect ripples in space-time? Think of an <em>interferometer</em>, like LIGO. It can be thought of as a two-way timing device: you send out a light beam along one arm, it comes back, and you time it. If it took longer than expected of light, the space must have stretched in between, and you have detected a gravitational wave. Of course it is more complicated than it sounds: instead of using a clock to time it, another light beam, sent out in a perpendicular direction is used. When they meet, they interfere destructively at the “dark port“. If a gravitational wave passes through, each of the arms would alternatively be stretched and compressed (while one arm stretches, the other compresses). They would no longer arrive at the same times as before, and would interfere constructively. You will see flickers of light at the “dark port” and declare that you have detected a gravitational wave.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="pix/Timing_Solution.jpg" class="img-fluid figure-img"></p>
+<figcaption>Timing solution for PSR J1614-2230. Taken from the Essential Radio Astronomy course hosted by the National Radio Astronomy Observatory (NRAO) here.</figcaption>
+</figure>
+</div>
+<p>But with pulsars, you use it as a one-way timing device: the pulsar sends out a pulse, and you time it. If it arrived at the right time (according to your timing model), then there is nothing. But if the pulse is late, you may have detected a gravitational wave. This is the principle behind the construction of a <strong>Pulsar Timing Array</strong>, or <strong>PTA</strong>: use many pulsars, time them and build their timing models. After you have got the timing models, you compare all the residuals with one another. But what are you looking for? If a gravitational wave did pass your pulsars in the PTA, you would see a <em>correlation</em> (or <em>anti-correlation</em>); in other words, you would see that the residuals all vary in either the <em>same</em> way, or in the exactly <em>opposite</em> way. If you see that, you may have detected gravitational waves. This correlation-anti-correlation signature you are looking for is known as the <strong>Hellings and Down curve</strong> and is shown below. It gives you the expected correlation (negative values imply an anti-correlation) between a pair of pulsars based on the angle between them. You calculate this for all the pulsar pairs in your PTA.</p>
+<div id="cell-fig-hellings-down" class="cell" data-execution_count="2">
+<div class="cell-output cell-output-stderr">
+<pre><code>/home/upanda/conda/lib/python3.11/site-packages/proplot/figure.py:469: MatplotlibDeprecationWarning: savefig() got unexpected keyword argument "facecolor" which is no longer supported as of 3.3 and will become an error two minor releases later
+  return func(self, *args, **kwargs)
+/home/upanda/conda/lib/python3.11/site-packages/proplot/figure.py:469: MatplotlibDeprecationWarning: savefig() got unexpected keyword argument "edgecolor" which is no longer supported as of 3.3 and will become an error two minor releases later
+  return func(self, *args, **kwargs)
+/home/upanda/conda/lib/python3.11/site-packages/proplot/figure.py:469: MatplotlibDeprecationWarning: savefig() got unexpected keyword argument "orientation" which is no longer supported as of 3.3 and will become an error two minor releases later
+  return func(self, *args, **kwargs)
+/home/upanda/conda/lib/python3.11/site-packages/proplot/figure.py:469: MatplotlibDeprecationWarning: savefig() got unexpected keyword argument "bbox_inches_restore" which is no longer supported as of 3.3 and will become an error two minor releases later
+  return func(self, *args, **kwargs)</code></pre>
+</div>
+<div class="cell-output cell-output-display">
+<div id="fig-hellings-down" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-hellings-down-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="index_files/figure-html/fig-hellings-down-output-2.png" width="743" height="714" class="figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-hellings-down-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;2: The <strong>Hellings-Down curve</strong> that you expect for the expected correlated response of a pair of pulsars in your PTA. <span class="math inline">\(\zeta\)</span> is the angle between the two different pulsars with respect to Earth, and <span class="math inline">\(\chi(\zeta)\)</span> is the expected correlation between their residuals that you expect.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>If you have been following all the arguments up till now, you may have noticed another thing I have glossed over: I did not tell you where the gravitational waves are coming from. Are they from black hole mergers? Neutron star mergers? Or something else entirely? The PTA, as it turns out, is the wrong kind of “instrument” to detect the kind of mergers detected by LIGO. What it is really detecting is the merger of entire galaxies. As galaxies merge, so do the <strong>supermassive black holes</strong> (<strong>SMBHs</strong>) at their centres, and any other, smaller black holes (inside the galaxies) may merge too. The whole event gives out quite a lot of ripples. Since there are about a 100 billion galaxies in the Universe, and we expect one to merge every 10 billion years, we expect 10 mergers per year. We can estimate, using this rate, that the number of mergers of supermassive black holes would be of the order of a <em>trillion</em> (1 with twelve zeros after it). All of these mergers, happening randomly all over the universe, form a background of ripples that is ever present. This is what the PTAs are out to detect, since their observation times are of the order of several weeks to several years, and the frequency of these ripples is of the order of a few nano- to micro-Hertz (frequency = <span class="math inline">\(\mathbf{f \sim \frac{1}{1 \, week} \, - \, \frac{1}{1 \, yr} \approx 10^{-6} - 10^{-9}}\)</span> Hz).</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="pix/GW_Freq_Range.png" class="img-fluid figure-img"></p>
+<figcaption>The frequency spectrum of gravitational waves and the sensitivity of the detectors plotted in terms of the characteristic strain. The Advance LIGO is on the right (at longer frequencies of 10 – 100 Hz), while IPTA is on the left. Taken from Timothy Pennucci’s presentation on Pulsar Timing at IPTA 2019, available here.</figcaption>
+</figure>
+</div>
+<p>The <strong>International Pulsar Timing Array</strong> (<strong>IPTA</strong>) comprises of radio telescopes from 10 countries (including the GMRT and Ooty Telescope arrays from India) that are detecting and timing as many MSPs as they can get their hands on. The IPTA has several country-specific chapters: the <strong>European Pulsar Timing Array</strong> (<strong>EPTA</strong>), the <strong>North American Nanohertz Observatory for Gravitational Waves</strong> (<strong>NANOGrav</strong>), and the <strong>Parkes Pulsar Timing Array</strong> (<strong>PPTA</strong>) as well as the emerging efforts like the <strong>Indian Pulsar Timing Array</strong> (<strong>InPTA</strong>), <strong>South African Pulsar Timing Array</strong> and the <strong>Chinese Pulsar Timing Array</strong>. The IPTA represents the growing trend in the scientific community of international collaborations (examples of other such collaborations are LIGO, ITER (International Thermonuclear Experimental Reactor), the TMT (Thirty Meter Telescope) and others). Such collaborations help scientists accomplish greater goals in lesser time than they could on their own. It also ensures that, in a time where more and more disciplines are crossing over one another, scientists across fields can help each other out. Additionally, in these politically troubled times, it also fosters friendly relations between different countries.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="pix/IPTA_Map.png" class="img-fluid figure-img"></p>
+<figcaption>The IPTA Consortium. Taken from the NANOGrav@Github page here.</figcaption>
+</figure>
+</div>
+<p>While they are still waiting for detections, they have slowly pulled the noose on the limits of the gravitational wave amplitudes that they could have detected but didn’t, using their 11-year dataset. This constraints models of galaxy evolution and galactic mergers. And PTAs can give out a lot of unexpected secondary science, from detecting variations in the solar wind to helping in navigation of space missions. Look out for news on detections (or no detections, which would be a surprising result in itself) by the year <em>2022</em>, when the IPTA datasets will cover their expected signal range.</p>
+<p>Meanwhile, the Universe shivers.</p>
+<section id="references-and-further-reading" class="level2">
+<h2 class="anchored" data-anchor-id="references-and-further-reading">References and Further Reading:</h2>
+<ol type="1">
+<li><strong>Pulsar timing arrays: the promise of gravitational wave detection</strong>, <em>Lommen, A., Rep.&nbsp;Prog. Phys., 78, 124901 (2015)</em>: A review of PTAs and their potential for detecting gravitational waves by Andrea Lommen.</li>
+<li><strong>The NANOGrav 11 yr Data Set: Solar Wind Sounding through Pulsar Timing</strong>, <em>Madison, D. R., et. al., ApJ, 872, 150 (2019)</em>: An analysis of the NANOGrav 11 yr Data Set to study variations in solar wind. Pulsars are accurate probes for the electron density of the ISM, through the time delays introduced by dispersion. Thus, a study of the timing residuals can tell you a lot about variations of electron density, including those caused by the solar wind.</li>
+<li><strong>Upper Limits on the Isotropic Gravitational Radiation Background From Pulsar Timing Analysis</strong>, <em>Hellings, R. W. and Downs, G. S., ApJ, 265: L39-L42 (1983)</em>: The original paper where the Hellings and Downs curve was first presented.</li>
+<li><strong>Discovery of a Pulsar in a Binary System</strong>, <em>Hulse, R. A. and Taylor, J. H., ApJ, 195: L51-53 (1975)</em> and <strong>A New Test Of General Relativity: Gravitational Radiation and the Binary Pulsar PSR 1913+16</strong>, <em>Taylor, J. H. and Weisberg, J. M., ApJ, 253: 908-920 (1982)</em>: The original discovery and analysis papers for the Hulse-Taylor binary system, where study of the gradual decline of the orbit period of the system through the timing residual of the pulsar provided the first indirect confirmation of gravitational waves. The predictions of General Relativity for, and observations of, the orbital period decline matched to unprecedented accuracy, leading to Hulse and Taylor winning the Nobel Prize in Physics in 1993.</li>
+<li>The <strong>IPTA 2019</strong> lectures are available <a href="https://github.com/ipta/ipta-2019-workshop/tree/master/lectures">here</a>.</li>
+<li>Also check out the <strong>Gravitational Wave Calculator</strong> <a href="http://gravcalc.org">here</a>, where you can populate the Universe with your own supermassive black holes and simulate the residuals you will get from a PTA.</li>
+</ol>
+</section>
+</div>
+
+
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/astrogewgaw\.com\/blog");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Published with <a href="https://quarto.org/">Quarto</a> v1.11.9</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>© 2026 <a href="https://astrogewgaw.com/about.html">Ujjwal Panda</a> | <a href="https://astrogewgaw.com/license.html">MIT License</a></p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

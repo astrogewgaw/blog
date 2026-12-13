@@ -1,0 +1,699 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>astrogewgaw | blog</title>
+<link>https://astrogewgaw.com/blog/</link>
+<atom:link href="https://astrogewgaw.com/blog/index.xml" rel="self" type="application/rss+xml"/>
+<description>Science writing by Ujjwal Panda.</description>
+<generator>quarto-1.11.9</generator>
+<lastBuildDate>Fri, 11 Sep 2020 00:00:00 GMT</lastBuildDate>
+<item>
+  <title>I call DIBs!</title>
+  <dc:creator>Ujjwal Panda</dc:creator>
+  <link>https://astrogewgaw.com/blog/posts/dibs/</link>
+  <description><![CDATA[ 
+
+
+
+
+<div style="text-align: justify">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://astrogewgaw.com/blog/posts/dibs/pix/featured.jpg" class="preview-image img-fluid figure-img"></p>
+<figcaption><strong>Time for some time travel (pun intended)…</strong></figcaption>
+</figure>
+</div>
+<p>Get in, we are going on a trip. Where? More like when! We are going to transverse time and space to try and solve a century-long scientific mystery. First stop, 1919! Hold on tight. The machine lurches. Reality flickers, like a candle in a gust of wind. You don’t know if you are going through time, or if time is going through you. But its over before you know it. You stumble out of the machine, and look around.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://astrogewgaw.com/blog/posts/dibs/pix/lick1900.jpg" class="img-fluid figure-img"></p>
+<figcaption><strong>The Lick Observatory</strong> in the year <strong>1900</strong>.</figcaption>
+</figure>
+</div>
+<p>You are on the top of a hill. An observatory dome towers over you. Where are we, you ask? We are at the famous Lick Observatory. In 1919. Right now, Mary Lea Heger is observing two stars from the 36-inch refractor, inside that dome you just saw. She is a PhD student studying the spectra of stars, particularly binary stars. But today she is looking at two non-binary stars: <img src="https://latex.codecogs.com/png.latex?%5Czeta"> Persei and <img src="https://latex.codecogs.com/png.latex?%5Crho"> Leonis. Soon, when she analyses the photographic plates she gets, she will detect two lines, at 5780 and 5795 Angstroms, that she won’t be able to identify. She doesn’t know this yet, but these were the first molecules that we ever discovered in space! And they are still unidentified!</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://astrogewgaw.com/blog/posts/dibs/pix/mary-lea-heger.png" class="img-fluid figure-img"></p>
+<figcaption>A photograph of the original <strong>Mills spectrograph</strong> on the 36-inch refractor at <strong>Lick Observatory</strong> as used by <strong>Mary Lea Heger</strong> (<strong>inset</strong>) for her observations of the first DIBs. The image of Heger, from the 1919 Blue &amp; Gold Yearbook, is courtesy of the Bancroft Library, University of California at Berkeley.</figcaption>
+</figure>
+</div>
+<p>In 1919, they were just two of those lines, but now (almost a century later) we know of more than 500 lines like that. These are the <strong>D</strong>iffuse <strong>I</strong>nterstellar <strong>B</strong>ands (<strong>DIBs</strong>). The only thing we can say for sure, based on how strong these lines are, and how squiggly they are, that they must be from molecules that are abundant throughout the interstellar medium. Over the years, scientists have narrowed it down to carbon-containing molecules, like long radical chains, or polycyclic aromatic hydrocarbons (PAHs). PAHs are large molecules made of several fused benzene rings. They are believed to be quite abundant in space, but none of their lab spectra has been matched to spectra from space. But there is still hope! And that hope comes in the form of <strong>fullerene</strong>. <strong>Fullerene</strong> (also known as <strong>buckyball</strong>) is an allotrope of carbon (just like diamond, or graphite) that consists of 60 carbon atoms, connected together in a soccer ball like structure. They are named after the architect Buckminster Fuller, an architect who made buildings that looked a like it.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://astrogewgaw.com/blog/posts/dibs/pix/fuller_building.jpg" class="img-fluid figure-img"></p>
+<figcaption><strong>Buckminster Fuller</strong> himself, in front of the geodesic dome of the <a href="https://en.wikipedia.org/wiki/Montreal_Biosphere"><strong>Montreal Biosphere</strong></a> that he designed.</figcaption>
+</figure>
+</div>
+<p>Okay, lets go back. We have to go to a different space and time now. Any guesses? This time we are going 75 years into the future! That should put us right in 1994. Here we go! I push the lever and the surroundings flicker and vanish. This time you are more used to the weird feeling that accompanies time travel, and when the machine stops you get down without stumbling. Why 1994? Because B. Foing and P. Ehrenfreund are here, and they are about to observe two really strong bands, at 9580 and 9642 Angstroms. See that dome over there? That houses a 1.5 meter Coudé telescope, with a spectrograph (named <strong>Aurélie</strong>), which they are going to observe the spectra of 7 stars.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://astrogewgaw.com/blog/posts/dibs/pix/coude_ohp.png" class="img-fluid figure-img"></p>
+<figcaption>The <strong>1.5 metre Coudé</strong> telescope at the <strong>Haute-Provence Observatory</strong> (<strong>OHP</strong>) which was used by Foing and Ehrenfreund for their observations.</figcaption>
+</figure>
+</div>
+<p>They will match the bands to two lines observed in the lab for the <strong>fullerene cation</strong>, <img src="https://latex.codecogs.com/png.latex?%5Cce%7BC_60%5E+%7D">. These lines were recorded using a technique called <strong>matrix isolation sepctroscopy</strong>. I know, that is a lot of words, so let us break it down! You see, whenever we take a spectra of a molecule, it can be affected by a lot of things: the temperature, the technique used, and the surroundings. If there are other molecules in the surroundings of the molecule we are observing, that can change the spectra. How? Through interactions. If they interact with the target molecule, they can affect the spectra. To avoid all of that, chemists can trap a molecule in a <em>matrix</em>, by freezing it with an inert gas like <strong>neon</strong> or <strong>argon</strong>. Since inert gases don’t interact with the molecule much, we get a spectra that is clean and sharp. But there is a little bit of a hitch.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://astrogewgaw.com/blog/posts/dibs/pix/auriele.jpg" class="img-fluid figure-img"></p>
+<figcaption>The high resolution spectrograph <strong>Aurélie</strong> at the <strong>Haute-Provence Observatory</strong> (<strong>OHP</strong>) which was used by Foing and Ehrenfreund for their observations.</figcaption>
+</figure>
+</div>
+<p>You see, a molecule trapped in frozen neon is not really like a molecule in the gas phase. And the spectra we observe in space is from gaseous molecules. So what do we do? We cheat! We <em>extrapolate</em> the values we get to what they should be if the molecule were a gas, and we compare that with the spectra from space. But, since we are guessing, our values have a certain error attached to them. For all this to work, the error in our guesses should be small. Why? Because there are, frankly, too many DIBs! In the entire range from 4000 to 10000 Angstroms where DIBs are found, there is, on average, at least 1 DIB per Angstrom. So if our error is big enough, we can never be sure which DIB it actually is that we are matching our molecule to.</p>
+<p>That’s why astrochemists decided to take on the challenge, and try to take a gas phase spectra of the fullerene cation. “No more cheating!”, they said. But this wasn’t going to be easy. You have to make fullerene first, then vaporise it, ionise it, and take a spectra. If enough quantities of fullerene cation is not produced, the spectra won’t be bright enough to be observed in the first place! So, astrochemists ended up cheating. This time though, they just cheated better.</p>
+<p>How did they do it? They took a fullerene cation, attached an He atom to it through a weak bond, and then later broke the bond, using a tuned laser. When the He atom broke away, the mass of the complex decreased. This can be detected. Since the whole process is dependent on the frequency of the laser, we can take the whole spectra by just repeating this process across the whole frequency range. And while it is still surrounded by He atoms (which could affect the spectra), the extrapolation is better this time. Enough to match the lines to specific DIBs!</p>
+<p>So did we end up solving the mystery of the DIBs? For that, we gotta go back! Jump in! The time machine vanishes, leaving behind no trace. As you get back to 2020, you wonder what the answer will be. Did we do it? Well, not yet. We have been trying though, getting more and more data from telescopes both on the ground, and out there in space, but the mystery of the DIBs remains unsolved. It is incredible, how we still haven’t indentified the first molecules we ever discovered in space. Who knows when we will find the answer?</p>
+<p><img src="https://astrogewgaw.com/blog/posts/dibs/pix/time_travel.png" class="img-fluid"></p>
+</div>
+
+
+
+ ]]></description>
+  <category>Chemistry</category>
+  <category>Astronomy</category>
+  <category>Astrochemistry</category>
+  <guid>https://astrogewgaw.com/blog/posts/dibs/</guid>
+  <pubDate>Fri, 11 Sep 2020 00:00:00 GMT</pubDate>
+  <media:content url="https://astrogewgaw.com/blog/posts/dibs/pix/featured.jpg" medium="image" type="image/jpeg" height="142" width="144"/>
+</item>
+<item>
+  <title>The Dark Stars</title>
+  <dc:creator>Ujjwal Panda</dc:creator>
+  <link>https://astrogewgaw.com/blog/posts/dark_stars/</link>
+  <description><![CDATA[ 
+
+
+
+
+<div style="text-align: justify">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://astrogewgaw.com/blog/posts/dark_stars/pix/featured.jpg" class="preview-image img-fluid figure-img"></p>
+<figcaption>An engineer examines six of the 18 <strong>JWST</strong> mirror segments after a test. <br> The <strong>JWST</strong> may help us discover dark stars. <br> <strong>Credits</strong>: Ball Aerospace &amp; Technologies Corp.</figcaption>
+</figure>
+</div>
+<p>Once upon a time, our Universe was simple. It was made of stars, galaxies and clusters of those galaxies. But then, it began to get complicated. Really complicated. First astronomers discovered a type of matter that they could not see: <strong>dark matter</strong>. While it never interacted with light or emitted any light on its own, it gravitationally attracted the ordinary matter around it. And this is what made it so important: to keep the stars in the galaxies and galaxies in the clusters, there needed to be more matter than could be seen through our telescopes. Dark matter became the cosmic glue that was necessary to keep the Universe from breaking apart. And then the story became even more muddled, when scientists discovered that something was powering the expansion of the Universe: it was accelerating, with galaxies moving apart from one another with greater and greater speeds. This mysterious force became <strong>dark energy</strong>, and is alone responsible for most of the energy content of the Universe today. Only one fourth of the Universe is made of dark matter, leaving only a measely 5% for all matter that we can see (known as <strong>baryonic matter</strong> because it is made up of <strong>baryons</strong>; <em>protons</em> and <em>neutrons</em>, which form all known matter, are baryons). The rest (about 70%) of the Universe is made of dark energy. But this is not dark energy’s story. This is the story of dark matter; of the time when the Universe was merely 200 million years old and the first stars were being born. There was a lot of dark matter around in those days. And it gave rise to stars of its own: the dark stars. These stars are <em>not</em> like normal stars. They are giant, puffy star-like objects which are powered, not by nuclear fusion, but by the annihilation of dark matter with itself.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://astrogewgaw.com/blog/posts/dark_stars/pix/Composition_Of_Universe.jpg" class="img-fluid figure-img"></p>
+<figcaption>A simple pie chart showing the composition of the Universe, as we currently understand it.</figcaption>
+</figure>
+</div>
+<p>It is believed (according to <em>one</em> of the many theories about dark matter; this is just one of the more widely accepted ones) that dark matter consists of <strong>WIMPs</strong> - <strong>W</strong>eakly <strong>I</strong>nteracting <strong>M</strong>assive <strong>P</strong>articles. These particles arose naturally in many alternatives to the standard model of particle physics before anyone even knew that dark matter existed, such as <strong>supersymmetry</strong> (a.k.a. <em>SUSY</em>). SUSY claims that every particle has a “<em>superpartner</em>”: the electron has the <em>selectron</em>, the proton has the <em>sproton</em>, and so on. The lightest of all these particles is a WIMP. It can be its own antiparticle, enabling WIMPs to annihilate one another. If we assume that WIMPs were in thermal equilibrium with the Universe when it was born, we can predict how many of them will be left behind today as they annihilate themselves into photons. Such a calculation predicts a dark matter density very close to the actual value today. This surprising coincidence is known, appropriately, as the “<strong><em>WIMP miracle</em></strong>”, and is the reason why they are considered as one of the best candidiates for dark matter today. Even a small concentration (<img src="https://latex.codecogs.com/png.latex?%5Csim%200.1%20%5C%25">) of such particles could power a star for million and billion of years. Dark stars are huge (<img src="https://latex.codecogs.com/png.latex?%5Csim%2010"> AU; 1 AU is the distance between the Sun and the Earth and is equal to kilometres!) and cool (surface temperatures of <img src="https://latex.codecogs.com/png.latex?%5Csim%2010,000"> K; for stars, that is <em>really</em> cool).</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://astrogewgaw.com/blog/posts/dark_stars/pix/darkstarsonHRdiagram.jpg" class="img-fluid figure-img"></p>
+<figcaption>Placing <strong>dark stars</strong> on the Hertzsprung–Russell diagram. As can be seen in the diagram, dark stars are way more luminous than normal stars, but also have very low surface temperatures. <strong>Credits</strong>: <a href="https://roenkelly.com/">Roen Kelly</a>.</figcaption>
+</figure>
+</div>
+<p>The dark matter is only a small part of these stars; most of their mass is comprised of hydrogen and helium, just like the first stars. They were born during clumpy times in the Universe. Dark matter and normal matter were together forming lots and lots of clumps, smaller than the Earth. These clumps came together to form bigger and bigger clumps, until eventually we had the stars, galaxies and galactic clusters that we see today. This is known as hierarchial clustering. These big clumps, known as <strong>dark matter halos</strong>, were rugby-like objects, with <img src="https://latex.codecogs.com/png.latex?%5Csim%2085%20%5C%25"> dark matter and <img src="https://latex.codecogs.com/png.latex?%5Csim%2015%20%5C%25"> normal matter in them. These halos were the sites of formation of the first stars, also called <strong>Population III stars</strong>.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://astrogewgaw.com/blog/posts/dark_stars/pix/Dark_matter_halo.png" class="img-fluid figure-img"></p>
+<figcaption>Projected density plot of a redshift <img src="https://latex.codecogs.com/png.latex?z%20=%202.5"> dark matter halo from a cosmological N-body simulation. The visible part of the galaxy (not shown in the image) lies at the dense centre of the halo and has a diameter of roughly 20 kiloparsecs. There are also many satellite galaxies, each with its own subhalo which is visible as a region of high dark matter density in the image. <strong>Credits</strong>: Wikipedia.</figcaption>
+</figure>
+</div>
+<p>At the center of these halos, where dark matter densities were the highest, dark stars formed. While they must have been only as heavy as our own Sun when they were born, they accreted mass from the surrounding gas clouds and grew to be huge, with almost tens of millions times the mass of our Sun. They were billions of times luminious than our Sun too. While <strong>Population II stars</strong> were massive too, they were never as massive as them: there masses were only <img src="https://latex.codecogs.com/png.latex?%5Csim%20140%20M_%7B%5Codot%7D">. This was because they were hotter (surface temperatures of <img src="https://latex.codecogs.com/png.latex?%5Csim%2050,000"> K) and they ionising photons produced through nuclear fusion prevented further accretion of matter. When the fuels runs out, these “massive” stars collapse directly to black holes.</p>
+<p>But what happens when the fuel runs out in “dark” stars? They too collapse under the crushing force of gravity. As they collapse, they either enter a brief period of fusion (transforming themselves into “massive” stars), or directly collapse to black holes (with masses of <img src="https://latex.codecogs.com/png.latex?10%5E%7B4%7D%20M%5C_%7B%5Codot%7D"> or greater). These black holes may have been the seeds of the <strong>supermassive black holes</strong> (or, <strong>SMBHs</strong>) that are now known to exist at the center of almost every galaxy. These SMBHs have masses millions, or even billions, of times the mass of our Sun. Many such black holes, like the one in the center of our own galaxy, the Milky Way, are dormant. But many others are active, accreting huge amounts of gas and spewing two jets from mutually opposite directions. The gas in these jets is accelerated to speeds close to the speed of light. Since the jet is surrounded by a magnetic field, these gas particles are stripped of their electrons, forming a <em>plasma</em> that starts to radiate all kinds of high-energy radiation, from X-rays to gamma rays. These violent objects are called <strong>active galactic nuclei</strong>, or <strong>AGNs</strong>. When many dark stars at the center of dark matter halos collapsed into black holes, these black holes must have merged together to form larger and larger ones, until they became <em>supermassive</em>.</p>
+<p>Dark stars, being so luminous, could be detected by the next generation of optical telescopes, most notably the <strong>James Webb Space Telescope</strong> that is being prepared for a launch date in 2021 by NASA. A successor to the already largely successful <strong>Hubble Space Telescope</strong>, the JWST will achieve higher resolutions and sensitivities, and observe the Universe at longer wavelengths, from long-wavelength visible through the mid-infrared range (<img src="https://latex.codecogs.com/png.latex?0.6%20-%2027%20%5Cmu">m). This will enable it to observe the Universe at higher <em>redshifts</em> (that is, objects that are more distant and older) than the HST. It will also use a sunshield to keep all of its instruments at very low (<img src="https://latex.codecogs.com/png.latex?%5Csim%2050"> K) temperatures, to avoid interference in the infrared. These qualities make the JWST an ideal instrument to probe the birth of the first stars, and detect the hypothesised dark stars as well. But, considering how large and bright they are, how will one differentiate them from, say, dwarf galaxies at similar redshifts? As it turns out, dark stars pulsate. Traditionally, the pulsation of (normal) stars are classified into two modes, depending on which force acts as the restoring factor:</p>
+<ol type="1">
+<li><p><strong>Acoustic</strong> or <strong>p-modes</strong>. Here, radiation pressure is the restoring force.</p></li>
+<li><p><strong>Gravity</strong> or <strong>g-modes</strong>. As the name suggests, gravity (or buoyancy) is the restoring force here.</p></li>
+</ol>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://astrogewgaw.com/blog/posts/dark_stars/pix/Dark_Star_IR_Simulated.jpg" class="img-fluid figure-img"></p>
+<figcaption>This artist’s conception shows what an invisible <em>dark star</em> might look like when viewed in infrared light that it emits as heat. The core is enveloped by clouds of hydrogen and helium gas. <strong>Credits</strong>: University of Utah.</figcaption>
+</figure>
+</div>
+<p>Dark stars are not very likely to have any g-modes. Even though they are very puffy, full of gas and radiation, the flow of heat among the layers of gas is remarkably stable. However, p-modes are still possible. These pulsations could be as short as a day, or as long as 2 years. They could be caused by pressure fluctuations, partially ionised layers of hydrogen and helium, or even small changes in the density of both dark and baryonic matter, which could change the rate at which those parts of the star are being heated. If these pulsations were to be detected, they could enable us to use the dark stars as <strong>standard candles</strong>.</p>
+<p>We know that the more distant a star is, the less bright it appears in the sky, even though in reality it may be many times brighter than our own Sun. This fact can be exploited; if we know how much radiation a star radiates, that is, how bright would it be if we could observe it at a fixed distance from us, we could use the relationship between how bright the star actually is and how bright it appears in the sky, to calculate the distance of the star from the Earth. For years, astronomers have used stars called <strong>Cepheid variables</strong> to do so. These stars pulsate in brightness: the period of their pulsations and their <em>luminosity</em> (how bright they <em>actually</em> are) are strongly related. Measure one and you have the other. They can, therefore, be treated as <em>standard candles</em> and used as markers to calculate cosmological distances. Similarly, at least in principle, dark stars could become standard candles, enabling us to calculate the distance to galaxies at high redshifts with high accuracy.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://astrogewgaw.com/blog/posts/dark_stars/pix/Cepheid.jpg" class="img-fluid figure-img"></p>
+<figcaption>An infographic on Cepheid variables. <strong>Credits</strong>: <a href="https://roenkelly.com/">Roen Kelly</a>.</figcaption>
+</figure>
+</div>
+<p>The pulsation period is also dependent on the masses of the WIMPs; the more the mass, the shorter the period. Thus, if we observe the periods, we could constrain the masses of WIMPs, helping physicists arrive at the correct model of dark matter. As we build bigger and better instruments to probe the Universe, we should be prepared for bigger and better surprises too, as we discover things beyond our feeble imaginations. Dark stars may be once such discovery.</p>
+</div>
+
+
+
+ ]]></description>
+  <category>Physics</category>
+  <category>Astronomy</category>
+  <category>Cosmology</category>
+  <category>Dark Matter</category>
+  <guid>https://astrogewgaw.com/blog/posts/dark_stars/</guid>
+  <pubDate>Sun, 30 Aug 2020 00:00:00 GMT</pubDate>
+  <media:content url="https://astrogewgaw.com/blog/posts/dark_stars/pix/featured.jpg" medium="image" type="image/jpeg" height="103" width="144"/>
+</item>
+<item>
+  <title>Crystallising Time</title>
+  <dc:creator>Ujjwal Panda</dc:creator>
+  <link>https://astrogewgaw.com/blog/posts/time_crystals/</link>
+  <description><![CDATA[ 
+
+
+
+
+<div style="text-align: justify">
+<p><img src="https://astrogewgaw.com/blog/posts/time_crystals/pix/featured.jpg" class="preview-image img-fluid"></p>
+<p><strong>Symmetry</strong> is boring. It implies a similarity, a blandness in things; the more <em>same</em> a thing is, the more <em>symmetrical</em> it will be. Take a white, featureless wall, for example. It is nothing to look at, but it is very symmetrical: reflect it, move it, rotate it, and it remains the same. But what if you notice a black spider, crawling its way up the wall? The symmetry of the wall has been broken. That’s why the spider caught your attention in the first place; our brains are trained to detect patterns and features. In other words, they are always looking out for broken symmetries. That’s why a <strong>crystal</strong> is such a beautiful thing. It breaks the symmetry of space itself; to ensure that we get the same thing after translating the lattice along any given direction, we have to move it a distance equal to the distance between the ions (or molecules, or atoms; see the figure below). Otherwise it doesn’t work. In slightly more mathematical terms, one would say that a crystal has broken the <strong>translational symmetry</strong> of space. It now has a <strong>discrete</strong> translational symmetry in space; move it finite steps and it is still symmetrical.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://astrogewgaw.com/blog/posts/time_crystals/pix/Crystal_Struct.png" class="img-fluid figure-img"></p>
+<figcaption>The translational symmetries of a crystal. If the crystal lattice is moved in either direction a.) or b.), the symmetry remains unchanged only when each ion is mapped to another of the same kind. The grey ions must go to other grey ones, and similarly for the white ions.</figcaption>
+</figure>
+</div>
+<p>But remember what Einstein told us? He said that, because of relativity, space and time are all mixed up; now it is <strong>spacetime</strong>, a 4-dimensional monstrosity. That starts to make you think: what if we broke the symmetry along the axis of time? What would happen then? Would we get a crystal in time? <strong>Frank Wilczek</strong><sup>1</sup> seemed to think so and he called them (surprise, surprise!) <strong>time crystals</strong>. He imagined a lump of particles on a <em>superconducting</em> ring, threaded by a magnetic field. In the ground state, his solutions showed that the system oscillated. That is, without taking in any energy, it started oscillating on its own. For those who smell something fishy already, you are not alone; <strong>Patrick Bruno</strong> smelt it too. He, in one small note<sup>2</sup>, calculated a lower ground state for the same system that did not oscillate at all. He then ruled out all such periodic rotating time crystals with a “no-go” theorem<sup>3</sup>. The train of time crystals had been stopped at the station before it could leave.</p>
+<p>But the train got another jump start when physicists began thinking about <strong>periodically driven systems</strong>. The previous version of time crystals had been trying to break <em>continuous</em> time translational symmetry. While quantum mechanics won’t allow that symmetry to break, it allowed one to break the symmetry if it were already a little broken; that is, if the time translational symmetry were <em>discrete</em>.</p>
+<p>Lets take an analogy in space to get a better feel of what’s happening here. <strong>Graphite</strong> is one of the crystalline forms of carbon (the other is <strong>diamond</strong>). The carbon atoms arrange themselves in stacks of honeycomb-like sheets. Like any other crystal, these sheets break the <em>continuous</em> symmetry of space into a <em>discrete</em> symmetry. When we cool down a graphite surface to very low temperatures and let methane gas loose over it, some of the methane molecules get adsorbed. Note the “<strong>d</strong>” – “<strong>adsorbed</strong>”, not “<strong>absorbed</strong>”. In the words of a chemist, this means that the methane molecules remain attached to the surface and don’t wiggle their way between the graphite sheets. Now lets take a camera and snap some pictures of the methane molecules on graphite. At temperatures greater than <img src="https://latex.codecogs.com/png.latex?%5Csim"> 60 K, the methane molecules are dancing on the surface, like they would do if they had been liquefied; they have formed a 2-D liquid on the surface. But if we lower the temperature further, the methane molecules stand “still”, occupying fixed positions on the graphite lattice. They have solidified and formed a “sub-lattice“. This sub-lattice is less symmetrical than the lattice of graphite. That means a symmetry has been broken: the discrete space translational symmetry of the graphite crystal.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://astrogewgaw.com/blog/posts/time_crystals/pix/Methane_On_Graphite.png" class="img-fluid figure-img"></p>
+<figcaption>Methane molecules (in yellow) solidified on the graphite lattice (in grey). An alternative possible sub-lattice is indicated by the positions in red.</figcaption>
+</figure>
+</div>
+<p>A <strong>time crystal</strong> is just like that, but in time instead of space. A periodically driven system is like a swing in the park that has to be pushed continuously. It is <em>discrete</em> in time; when we break that discrete time symmetry, we make a time crystal. But remember: a crystal does not require any energy to remain in <em>equilibrium</em>. In fact, when it forms, it releases energy because it is more stable than the atoms, ions or molecules it’s made up of. Our time crystal must also be in some kind of <em>equilibrium</em>. Unfortunately, a periodically driven system can <em>never</em> be in equilibrium; the swing will go to-and-fro only as long as we push it. But if we take our camera and snap pictures every time the swing goes forward after a push, all our pictures will be the same. Thus, our system could act like a system at equilibrium, if only we observed it at those particular times. This kind of equilibrium is called <strong>crypto-equilibrium</strong>. However, we have bigger problems. As our system oscillates, it absorbs energy with each push; if we wait long enough, it will heat up more and more until it reaches <em>infinite</em> temperatures! Theoretically, that is. So how do we prevent our time crystals from blowing up?</p>
+<p>In <strong>classical mechanics</strong>, energy is <em>continuous</em>: a classical system will absorb and emit any amount of energy. But we know that this world runs on <strong>quantum mechanics</strong> and in quantum mechanics energy is <em>discrete</em>. Our quantum system will only absorb and emit certain quanta of energy. So, a periodically driven system absorbs only certain amounts of energy every time. If the rate at which this energy is being given is large enough compared to the energy quanta, the energy absorbed will spread over the many energy levels of the system and this will make the heating up of the system a <em>very slow</em> process. This stage is known as a <strong>pre-thermal state</strong>. And even this spread of energy can be stopped in its tracks if the components of the systems start to interact in a phenomenon known as <strong>many body localisation</strong> (or, <strong>MBL</strong>). Through its interactions, it can trap the excitations in energy and prevent them from going anywhere. Our time crystals, if carefully made, won’t blow up at all: they could exist forever without heating up. But classical time crystals will blow up, unless they are coupled to a <strong>dissipative bath</strong>. The bath will absorb all the heat and release it carefully, stabilising the crystal, just like a bucket of cool water.</p>
+<p>Well, we have made our time crystals. But what do they look like? Recall our methane molecules on graphite. When the methane solidifies, it occupies a sub-lattice over the lattice of graphite. They could occupy either one of two sub-lattices (indicated by the already occupied positions and the positions indicated in red in the image we saw above). Each sub-lattice has half of the positions that the methane molecules can occupy on the main lattice. Similarly, a time crystal crystallises into a sub-lattice in <em>time</em>. This “sub-lattice” is nothing but another <em>periodicity</em>, but one that is different from the period of the drive that’s pushing the system. Intuitively, we could guess that this period would be <em>twice</em> that of the drive (that is, a frequency that is <em>half</em> the frequency of the drive), because the methane molecules occupied only <em>half</em> of the positions in the sub-lattice. This property of time crystals is known as a <strong>sub-harmonic response</strong>; the system would eventually settle into a frequency of oscillation that will be a multiple of <em>half</em> the drive frequency.</p>
+<section id="faradays-patterns-and-time-crystals" class="level2">
+<h2 class="anchored" data-anchor-id="faradays-patterns-and-time-crystals">Faraday’s Patterns and Time Crystals</h2>
+<p>The sub-harmonic response that we just met was, when first discovered in time crystals, was touted as a fundamentally new property that differentiated them from classical systems. In fact:</p>
+<blockquote class="blockquote">
+<p><strong>Any such time crystal should return back to its initial state at specific times, while spontaneously locking to an oscillation period that differs from that of any external time-dependent forces. Hence this definition excludes all known classical oscillatory systems such as waves or driven pendulums. From “<em>How to Create a Time Crystal</em>”, Richerme, P., Physics 10, 5 (2017), page 1.</strong></p>
+</blockquote>
+<p>But perhaps <strong>Michael Faraday</strong> would disagree. In 1831 (<strong>188</strong> years ago!) <sup>4</sup>, he was studying patterns (known as <strong>Chladni patterns</strong>) created when powdery materials (like sand) or fluids on a surface (like water) were set into motion by an external drive (like a violin bow; we would probably use a loudspeaker). The amplitude and frequency of these patterns can be changed by changing the force and frequency of the drive.</p>
+<div class="quarto-video ratio ratio-16x9"><iframe data-external="1" src="https://www.youtube.com/embed/1yaqUI4b974" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
+<p><strong>Video</strong>: <strong>Chladni patterns</strong> formed when sand is excited on a square plate using a loudspeaker.</p>
+<p>If we excite the fluid weakly, the surface remains flat. As we excite it more and more strongly, the flat surface of the fluid breaks up into beautiful patterns as it becomes more and more unstable. He recorded many beautiful patterns in the appendix of his paper. He eventually slowed down the patterns enough that he could see that the hills and valleys of vibration of the fluid on the surface formed a chessboard-like pattern.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://astrogewgaw.com/blog/posts/time_crystals/pix/Faraday_Instability.jpg" class="img-fluid figure-img"></p>
+<figcaption>A <strong>Faraday instability</strong> in a viscous fluid, showing the characteristic chessboard pattern that Faraday observed.</figcaption>
+</figure>
+</div>
+<p>To quote the great man himself:</p>
+<blockquote class="blockquote">
+<p><strong>It could now be observed that the ridges on either side the vibrating plane consisted of two alternating sets; the one set rising as the other fell. For each fro and to motion of the plane, or one complete vibration, one of the sets appeared, so that in two complete vibrations the cycle of changes was complete. From <sup>5</sup>, page 335.</strong></p>
+</blockquote>
+<p>Sound familiar? Faraday saw a periodically-driven classical system (his fluid on a surface excited by a violin bow) break its discrete symmetry in time further and oscillate at a period that was twice the period of the drive. It took 123 years before, in 1954, a theory of this phenomenon, known as the Faraday instability, emerged out of the work of mathematicians <strong>T. B. Benjamin</strong> and <strong>F. Ursell</strong><sup>6</sup>. They found that the systems Faraday was studying obeyed the <strong>Mathieu equation</strong>. It’s solutions have well-known properties, the important one being that for a particular set of solutions, the system locks itself into a sub-harmonic response.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://astrogewgaw.com/blog/posts/time_crystals/pix/Stability_Chart_Mathieu.png" class="img-fluid figure-img"></p>
+<figcaption>The stability chart for the Mathieu equation, showing the behaviour different sets of solutions would have. The two “half-frequency” regions refer to the sub-harmonic response. Taken from <strong>6</strong>.</figcaption>
+</figure>
+</div>
+<p>Time crystals may have once sounded like a lubricious theorist’s dream, but, given a firm physical basis through the magic of quantum mechanics, they were rapidly realised in the laboratory. To make them<sup>7</sup>, a group of 10 ions were stored in configuration of electric fields known as the <strong>Paul trap</strong>. These ions were trapped in a straight line, since the trap itself is linear. This system oscillated between two states initially: one where all ions had spins aligned on one particular side and the spins flipped to an almost opposite direction, and the other where these flipped spins interacted through many long-range interactions. Then, a laser introduced some disorder. Now, the system flipped between three states: first the spins were aligned in the same direction and then flipped almost completely, then the spins interacted strongly, and then the spins became strongly randomised. The system goes through 100 of such cycles. Eventually, the system settled down to the predicted sub-harmonic response (see the figure below; the cryptic <strong><img src="https://latex.codecogs.com/png.latex?%5Cmathcal%7BH%7D"></strong> is the <strong>Hamiltonian</strong> of the system, a quantity that characterises the state of the system uniquely. Don’t worry too much about it if you haven’t seen or heard of it before. It just means that the system is in another, different state).</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://astrogewgaw.com/blog/posts/time_crystals/pix/Time_Crystal.png" class="img-fluid figure-img"></p>
+<figcaption>The system of ions that acts as a time crystal. The system flips between states 1, 2 and 3 for a 100 cycles. Taken from <strong>4</strong>.</figcaption>
+</figure>
+</div>
+<p>And thus, a time crystal was born.</p>
+<p>The experiment could not have been carried out without many of the instrumental methods that scientists now have to trap, control and probe individual atoms, ions and molecules (for more such feats, check out my article on how scientists implemented a <strong>Maxwell’s demon</strong> in the lab <a href="../../posts/demons/index.html">here</a>). Using these techniques, they have even crystallised time.</p>
+<p><em>Wonder what they will do next</em>.</p>
+</section>
+<section id="references-and-further-reading" class="level2">
+<h2 class="anchored" data-anchor-id="references-and-further-reading">References and Further Reading:</h2>
+</section>
+</div>
+
+
+
+
+<div id="quarto-appendix" class="default"><section id="footnotes" class="footnotes footnotes-end-of-document"><h2 class="anchored quarto-appendix-heading">Footnotes</h2>
+
+<ol>
+<li id="fn1"><p>Quantum Time Crystals, Wilczek, F., Phys. Rev.&nbsp;Lett. 109, 160401 (2012): The first (but flawed) paper that suggested the idea of time crystals.↩︎</p></li>
+<li id="fn2"><p>Comment on ‘‘Quantum Time Crystals’’, Bruno, P., Phys. Rev.&nbsp;Lett. 110, 118901 (2013)↩︎</p></li>
+<li id="fn3"><p>Impossibility of Spontaneously Rotating Time Crystals: A No-Go Theorem, Bruno, P., Phys. Rev.&nbsp;Lett. 111, 070402 (2013)↩︎</p></li>
+<li id="fn4"><p>On a Peculiar Class of Acoustical Figures; and on Certain Forms Assumed by Groups of Particles upon Vibrating Elastic Surfaces, Faraday, M., Philos. Trans. R. Soc. London 121, 299 (1831).↩︎</p></li>
+<li id="fn5"><p>On a Peculiar Class of Acoustical Figures; and on Certain Forms Assumed by Groups of Particles upon Vibrating Elastic Surfaces, Faraday, M., Philos. Trans. R. Soc. London 121, 299 (1831).↩︎</p></li>
+<li id="fn6"><p>The Stability of the Plane Free Surface of a Liquid in Vertical Periodic Motion, Benjamin, T. B., Ursell, F., Proc. R. Soc. A 225, 505 (1954).↩︎</p></li>
+<li id="fn7"><p>Observation of a Discrete Time Crystal, Zhang, J., et al., Nature 543, 217 (2017)↩︎</p></li>
+</ol>
+</section></div> ]]></description>
+  <category>Physics</category>
+  <category>Quantum Mechanics</category>
+  <guid>https://astrogewgaw.com/blog/posts/time_crystals/</guid>
+  <pubDate>Sat, 08 Aug 2020 00:00:00 GMT</pubDate>
+  <media:content url="https://astrogewgaw.com/blog/posts/time_crystals/pix/featured.jpg" medium="image" type="image/jpeg" height="90" width="144"/>
+</item>
+<item>
+  <title>Molecules Blazing from the Distant Past</title>
+  <dc:creator>Ujjwal Panda</dc:creator>
+  <link>https://astrogewgaw.com/blog/posts/blazar_chemistry/</link>
+  <description><![CDATA[ 
+
+
+
+
+<div style="text-align: justify">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://astrogewgaw.com/blog/posts/blazar_chemistry/pix/ESO_ALMA_Hubble_PKS_1830_211.jpg" class="preview-image img-fluid figure-img"></p>
+<figcaption>This image from the <strong>NASA</strong>/<strong>ESA</strong> <strong>Hubble Space Telescope</strong> shows the distant active galaxy <strong>PKS 1830-211</strong>. It shows up as a unremarkable looking star-like object, hard to spot among the many such closer real stars in the picture. Recent <strong>ALMA</strong> observations show both components of this distant gravitational lens and are marked in <em>red</em> on this composite picture. <strong>Credit</strong>: <strong>ALMA</strong>(<strong>ESO</strong>/<strong>NAOJ</strong>/<strong>NRAO</strong>)/<strong>NASA</strong>/<strong>ESA</strong>/<strong>I. Marti-Vidal</strong>.</figcaption>
+</figure>
+</div>
+<section id="prelude" class="level2">
+<h2 class="anchored" data-anchor-id="prelude">Prelude</h2>
+<blockquote class="blockquote">
+<p><strong>What if you could race a beam of light?</strong></p>
+</blockquote>
+<p>You are at the starting line. In position. Ready to move. The gun goes “BAM!”, and, before you can even blink, the laser beam is already ahead of you. You start to run. Drops of sweat go down your brow. Your muscles are screaming. Your ears are ringing as the air howls past you. Releasing all the energy you have left in one final burst of speed, you finally catch up! You turn your head to look at the beam. <em>What do you see?</em></p>
+<p>This might sound like a weird dream, but this is what Einstein was dreaming about when he was 16. Physics at the time told him two different, contradictory things: that the speed of the laser beam had to remain the same, even if you ran alongside it, and that if you ran alongside anything, even a beam of light, at it’s speed, you should see it as if it were still. So which is true? Will you see a still laser beam, or won’t you?</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://astrogewgaw.com/blog/posts/blazar_chemistry/pix/onabeamoflight.jpeg" class="img-fluid figure-img"></p>
+<figcaption>One day, while riding his bicycle, he gazes at the rays of sunlight beaming from the Sun to the Earth and wonders what it would be like to ride on them, transporting himself into that fantasy: ‘It was the biggest, most exciting thought Albert had ever had. And it filled his mind with questions.’ From <sup>1</sup>.</figcaption>
+</figure>
+</div>
+<p>Einstein finally answered this question with a definitive “No” when he grew up. In fact, he was sure no one could actually run as fast as a laser beam, let alone outrun it. And so we got our cosmic speed limit: whether it was the light in our lasers, or the light from the stars, all of it had to go at the same speed. This simple fact has all kind of consequences. Think of the light from stars. The nearest star, <strong>Proxima Centauri</strong>, is almost 38 trillion kilometres away. But the speed of light is only about 300 thousand kilometres per second! That means it will take the light from it almsot 4 whole years before it can get to Earth! Even the light from our own Sun takes 8 minutes to get to us. If the Sun exploded right now, we can go on with our lives for a full 8 minutes before we realise that we are goners.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://astrogewgaw.com/blog/posts/blazar_chemistry/pix/proxima.jpg" class="img-fluid figure-img"></p>
+<figcaption>Shining brightly in this <strong>Hubble</strong> image is our closest stellar neighbour: <strong>Proxima Centauri</strong>. These observations were taken using Hubble’s <strong>Wide Field and Planetary Camera 2</strong> (<strong>WFPC2</strong>).</figcaption>
+</figure>
+</div>
+<p>So most of the light we see when we look at the night sky is <em>old</em>. And when I say old, I mean anything from 4 years to several <em>billion</em> years! Astronomers collect all this light and tell us all kinds of stuff: How do planets, stars and galaxies form? How did the Universe become like this? The <em>older</em> the light, the further back they can look into time.</p>
+</section>
+<section id="is-it-a-star-is-it-a-galaxy-no-its-a-quasar" class="level2">
+<h2 class="anchored" data-anchor-id="is-it-a-star-is-it-a-galaxy-no-its-a-quasar">Is it a star? Is it a galaxy? No, it’s a quasar!</h2>
+<p>Once upon a time, astronomers saw some <em>really</em> old light. They didn’t know how old it was yet; many thought it was coming from stars in our own galaxy. But if they were stars, they were weird: they emitted a lot of radiation across the entire electromagnetic spectrum, their spectral lines were all over the place, and their brightness changed over hours or days. And then scientists discovered that they could observe <em>radio waves from space</em>. Astronomers, new to the world of radio engineering, started the construction of the first radio telescopes and began surveying the radio sky. The weird stars started turning up again, this time as mysterious radio sources. They could not be matched to anything in the optical sky. It was not until 1962, when Cyril Hazard and John Bolton observed one of them, <strong>3C 273</strong>, just as it disappeared behind the Moon (a phenomenon known as <strong>occultation</strong>). This allowed them to precisely figure out where it was in the sky, and match it to a single star-like object in the Virgo constellation. But it hadn’t been easy: the Parkes Radio Telescope, which was used for the observation, could not tip down enough for the observation, and Bolton had to cut down a bunch of trees, remove the telescope’s safety bolt, and tilt the several thousand ton dish himself to catch <strong>3C 273</strong>!</p>
+<p>We now know that <strong>3C 273</strong> was one of the first <strong>quasars</strong>. Quasars are really strange objects, as Maarten Schmidt found out to his credit when he sat down to decipher the spectrum of <strong>3C 273</strong>. He realised that many of the lines corresponded to hydrogen! But the lines were <strong>red-shifted</strong>: this meant that <strong>3C 273</strong> was moving away from us. It was receding away from us at <em>47,000 kilometres per second</em>, which meant that it must be <em>3 billion light years away</em>!</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://astrogewgaw.com/blog/posts/blazar_chemistry/pix/3C273_ESA_Hubble.jpg" class="img-fluid figure-img"></p>
+<figcaption>Optical image of the quasar <strong>3C273</strong>, obtained with the <strong>Hubble Space Telescope</strong>. The quasar resides in a giant elliptical galaxy in the constellation of <strong>Virgo</strong> at a distance of about <em>2.5 billion light-years</em>. It was the <em>first</em> quasar ever to be identified. Image via <strong>ESA</strong>/<strong>Hubble</strong>/<strong>NASA</strong>/<strong>MPE</strong>.</figcaption>
+</figure>
+</div>
+<p>Scientists now know that quasars are actually <em>supermassive black holes</em> at the center of galaxies, eating the material around them at a furious pace. Gravity is so strong close to the black hole that electrons are <em>ripped apart</em> from the atoms in the gas, forming a <em>plasma</em>. The plasma now starts to accelerate as it approaches the black hole further, until it is moving at speeds close to <em>the speed of light</em>! Whenever anything charged moves at those speeds, it starts to radiate; and since quasars are eating so much of plasma so quickly, they radiate a <em>lot</em> of energy (enough to <em>outshine</em> their host galaxy!). They are some of the <em>brightest</em> and <em>oldest</em> objects in the Universe.</p>
+</section>
+<section id="staring-into-the-barrel-of-a-gun." class="level2">
+<h2 class="anchored" data-anchor-id="staring-into-the-barrel-of-a-gun.">Staring into the barrel of a gun.</h2>
+<p>But quasars don’t just eat things: sometimes, they eject material out, in the form of <em>jets</em>. These jets of plasma are speeding away at close to the speed of light too! Quasars like this are called <strong>active galactic nuclei</strong>, or <strong>AGNs</strong>. These jets emit everything, from <em>radio waves</em> to <em><img src="https://latex.codecogs.com/png.latex?%5Cgamma">-rays</em>. They can stretch across several light years (for example, look at this one, seen by the <em>Hubble</em> while observing the AGN <strong>M 87</strong>; the jet is at least <em>5,000</em> light years across!).</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://astrogewgaw.com/blog/posts/blazar_chemistry/pix/m87jethubble.jpg" class="img-fluid figure-img"></p>
+<figcaption>The jet emerging from the galactic core of <strong>M87</strong> (<strong>NGC 4486</strong>). The jet extends to about <strong>5000 light years</strong>. The data used in this image was collected with <strong>Hubble’s Wide Field Planetary Camera 2</strong> in <strong>1998</strong> by <strong>J.A. Biretta</strong>, <strong>W.B. Sparks</strong>, <strong>F.D. Macchetto</strong>, and <strong>E.S. Perlman</strong> (<strong>STScI</strong>). This composite image was compiled by the <strong>Hubble Heritage</strong> team based on these exposures of <em>ultraviolet</em>, <em>blue</em>, <em>green</em>, and <em>infrared</em> light.</figcaption>
+</figure>
+</div>
+<p>But wait up: if nothing, not even light, can escape from a black hole, how are they emitting jets in the first place? They use some nifty tricks! A lot of black holes rotate (that is, spin on their own axis). As they do, they curve space into swirls, like that foam on the top of your cappacino. But the black holes that power AGNs don’t just end up swirling space: they swirl up the magnetic fields too! These magnetic fields came from that spinning disk of <em>plasma</em> around them. The field lines get all twisted until they form a long <em>helix</em>. This can take particles from that same disk and spit them out in the form of a jet<sup>2</sup> (see the figure <em>below</em>).</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://astrogewgaw.com/blog/posts/blazar_chemistry/pix/blackholejet.jpg" class="img-fluid figure-img"></p>
+<figcaption>Artist’s impression of the formation region of <strong>M87</strong>’s jet. An accretion disk (<em>red-yellow</em>) surrounds the black hole, and its magnetic field lines twist tightly to channel the outpouring subatomic particles into a narrow jet. The jet opens widely near the black hole, then is shaped into a narrower beam within a light-year of the black hole. Credit: <strong>NASA</strong>/<strong>ESA</strong> and <strong>Ann Feild</strong> (<strong>Space Telescope Science Institute</strong>).</figcaption>
+</figure>
+</div>
+<p>Sometimes these jets are pointed almost at us, like the barrel of a gun! When this happens, we call it a <strong>blazar</strong>! <strong>Blazars</strong> are basically quasars, just viewed from a different point of view. When these objects were first discovered, scientists thought they were all different from one another, which is why they all have their own names. It is only in the past few decades that we have begun to understand how supermassive black holes emit these jets, which has led to a <em>unified theory</em> of these objects.</p>
+<p>Who says we haven’t got a unified theory?</p>
+</section>
+<section id="gazing-into-our-astrochemical-past." class="level2">
+<h2 class="anchored" data-anchor-id="gazing-into-our-astrochemical-past.">Gazing into our astrochemical past.</h2>
+<p>So when astronomers pointed their radio telescopes at blazar <strong>PKS 1830-11</strong>, they thought they knew what to expect. But, as is usual in this thing we call science, they were wrong. Where they expected to see a star-like object, they instead saw a distorted image (see <em>below</em>). There was a faint ring, bound by two diagonally opposite blobs of light. They weren’t expecting it, but they knew what this was: a <strong>gravitational lens</strong>! Since gravity can distort space, it can also bend light, sort of like the lens in someone’s spectacles. This bending makes objects, especially massive ones, like galaxies and star clusters, as lenses. They bend the light behind them into arcs segments and rings. So when we got the first images of PKS 1830-11, we knew what we were looking at: there was something in the way! By calculating the amount of distortion, we could even estimate how massive the object blocking our line of sight was. Turns out, a galaxy was blocking and bending all the light from our blazar. This galaxy is so far away that it is like looking almost 7 <em>billion</em> years into our Universe’s past!</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://astrogewgaw.com/blog/posts/blazar_chemistry/pix/PKS_1830_211_MERLIN_5_GHz.gif" class="img-fluid figure-img"></p>
+<figcaption>PKS 1830-211 (MERLIN image at 5 GHz). The <strong>M</strong>ulti-<strong>E</strong>lement <strong>R</strong>adio <strong>L</strong>inked <strong>I</strong>nterferometer <strong>N</strong>etwork (<strong>MERLIN</strong>) is an interferometer array of radio telescopes spread across England, maintained by the <strong>Jodrell Bank Observatory</strong>. It has now been upgraded to the <a href="http://www.e-merlin.ac.uk/"><strong>e-MERLIN</strong></a> (<strong>e</strong> for <strong>enhanced</strong>) array.</figcaption>
+</figure>
+</div>
+<p>But scientists didn’t know the jackpot they had got on their hands yet. You see, the galaxy wasn’t just in the way: it was almost head-on. This meant that the light from the blazar, which was being bent by our galaxy, was passing through that galaxy’s disk of gas and dust, before reaching our telescopes. So when scientists decided to survey <strong>PKS 1830-11</strong> for the first time, they ended up being surprised again: they found <strong>34</strong> different species of molecules there! How did that happen? When we throw light waves on to molecules, they end up absorbing the light. But they do this in a weird way: they only absorb certain wavelengths of light. So when the light from the blobs passed through the galaxy’s disk, molecules that were present in the gas absorbed some of that light. Depending on which wavelengths got absorbed, we could tell which molecules were present in that galaxy!</p>
+<p>That means that only we detected molecules in a galaxy far, far away, but we discovered molecules that were formed more than 7 <em>billion</em> years ago! This helps us study a <em>lot</em> of things. We can study how the Universe was enriched in all the chemical elements we know through the explosion of stars, by looking at the ratios of <em>isotopes</em> in our molecules. We just didn’t detect <img src="https://latex.codecogs.com/png.latex?%5Cce%7BSiO%7D">, we also got <img src="https://latex.codecogs.com/png.latex?%5Cce%7B%5E%7B29%7DSiO%7D"> and <img src="https://latex.codecogs.com/png.latex?%5Cce%7B%5E%7B30%7DSiO%7D">. So we can now find out how much was <img src="https://latex.codecogs.com/png.latex?%5Cce%7B%5E%7B28%7DSi%7D"> there, compared to <img src="https://latex.codecogs.com/png.latex?%5Cce%7B%5E%7B29%7DSi%7D"> or <img src="https://latex.codecogs.com/png.latex?%5Cce%7B%5E%7B30%7DSi%7D">. As it turns out, the ratios then and now are quite different. This means that there wasn’t a lot of material being contributed from the explosions of low mass stars; most of it was coming from the discharges and explosions of <em>massive</em> stars!</p>
+<p>We can even probe if there were any variations in the fundamental constants of physics on cosmological time scales. Because whatever your textbooks may tell you, physicists do not take it for granted that the fundamental constants, like the electron mass, say, were always “<em>constant</em>”. It could be that they had very different values in the past, and they evolved to have the values they do now. To test that, scientists often look at objects, like PKS 1830-11, that are very far away. In our case, since astronomers found a lot of molecules, they could just see if their calculations of where the absorbed wavelengths should be agreed with where they were. Since they had to use many of the fundamental constants we have now to do that, if their answers came out way off the actual values, we could say that constants have changed! But don’t fret, the constants are <em>safe</em>: if they have changed, the change is <em>too small</em>.</p>
+<p>PKS 1830-211 is now known to have at least <strong>42</strong> different species of molecules<sup>3</sup>: it is, in fact, the extragalactic object with the <em>largest</em> number of space molecules detected yet. Some of those species are:</p>
+<div style="text-align: center">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 14%">
+<col style="width: 85%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Number of atoms</th>
+<th>Molecules discovered</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1 atom</td>
+<td><img src="https://latex.codecogs.com/png.latex?%5Cce%7BH%7D">, <img src="https://latex.codecogs.com/png.latex?%5Cce%7BC%7D"></td>
+</tr>
+<tr class="even">
+<td>2 atoms</td>
+<td><img src="https://latex.codecogs.com/png.latex?%5Cce%7BCH%7D">, <img src="https://latex.codecogs.com/png.latex?%5Cce%7BOH%7D">, <img src="https://latex.codecogs.com/png.latex?%5Cce%7BCO%7D">, <img src="https://latex.codecogs.com/png.latex?%5Cce%7B%5E%7B13%7DCO%7D">, <img src="https://latex.codecogs.com/png.latex?%5Cce%7BCS%7D">, <img src="https://latex.codecogs.com/png.latex?%5Cce%7BC%5E%7B34%7DS%7D">, <img src="https://latex.codecogs.com/png.latex?%5Cce%7BSiO%7D">, <img src="https://latex.codecogs.com/png.latex?%5Cce%7B%5E%7B29%7DSiO%7D">, <img src="https://latex.codecogs.com/png.latex?%5Cce%7B%5E%7B30%7DSiO%7D">, <img src="https://latex.codecogs.com/png.latex?%5Cce%7BNS%7D">, <img src="https://latex.codecogs.com/png.latex?%5Cce%7BSO%7D">, <img src="https://latex.codecogs.com/png.latex?%5Cce%7BSO%5E%7B+%7D%7D"></td>
+</tr>
+<tr class="odd">
+<td>3 atoms</td>
+<td><img src="https://latex.codecogs.com/png.latex?%5Cce%7BNH_%7B2%7D%7D">, <img src="https://latex.codecogs.com/png.latex?%5Cce%7BH_%7B2%7DO%7D">, <img src="https://latex.codecogs.com/png.latex?%5Cce%7BH_%7B2%7D%5E%7B17%7DO%7D">, <img src="https://latex.codecogs.com/png.latex?%5Cce%7BC_%7B2%7DH%7D">, <img src="https://latex.codecogs.com/png.latex?%5Cce%7BHCN%7D">, <img src="https://latex.codecogs.com/png.latex?%5Cce%7BH%5E%7B13%7DCN%7D">, <img src="https://latex.codecogs.com/png.latex?%5Cce%7BHC%5E%7B15%7DN%7D">, <img src="https://latex.codecogs.com/png.latex?%5Cce%7BHNC%7D">, <img src="https://latex.codecogs.com/png.latex?%5Cce%7BHN%5E%7B13%7DC%7D">, <img src="https://latex.codecogs.com/png.latex?%5Cce%7BH%5E%7B15%7DNC%7D">, <img src="https://latex.codecogs.com/png.latex?%5Cce%7BN_%7B2%7DH%5E%7B+%7D%7D">, <img src="https://latex.codecogs.com/png.latex?%5Cce%7BHCO%5E%7B+%7D%7D">, <img src="https://latex.codecogs.com/png.latex?%5Cce%7BH%5E%7B13%7DCO%5E%7B+%7D%7D">, <img src="https://latex.codecogs.com/png.latex?%5Cce%7BHC%5E%7B18%7DO%5E%7B+%7D%7D">, <img src="https://latex.codecogs.com/png.latex?%5Cce%7BHC%5E%7B17%7DO%5E%7B+%7D%7D">, <img src="https://latex.codecogs.com/png.latex?%5Cce%7BHOC%7D">, <img src="https://latex.codecogs.com/png.latex?%5Cce%7BHOC%5E%7B+%7D%7D">, <img src="https://latex.codecogs.com/png.latex?%5Cce%7BH_%7B2%7DS%7D">, <img src="https://latex.codecogs.com/png.latex?%5Cce%7BH_%7B2%7D%5E%7B34%7DS%7D">, <img src="https://latex.codecogs.com/png.latex?%5Cce%7BH_%7B2%7DCl%5E%7B+%7D%7D">, <img src="https://latex.codecogs.com/png.latex?%5Cce%7BH_%7B2%7D%5E%7B37%7DCl%5E%7B+%7D%7D">, <img src="https://latex.codecogs.com/png.latex?%5Cce%7BHCS%5E%7B+%7D%7D">, <img src="https://latex.codecogs.com/png.latex?%5Cce%7BC_%7B2%7DS%7D"></td>
+</tr>
+<tr class="even">
+<td>4 atoms</td>
+<td><img src="https://latex.codecogs.com/png.latex?%5Cce%7BNH_%7B3%7D%7D">, <img src="https://latex.codecogs.com/png.latex?%5Cce%7BH_%7B2%7DCO%7D">, <img src="https://latex.codecogs.com/png.latex?%5Cce%7Bl-C_%7B3%7DH%7D">, <img src="https://latex.codecogs.com/png.latex?%5Cce%7BHNCO%7D">, <img src="https://latex.codecogs.com/png.latex?%5Cce%7BHOCO%5E%7B+%7D%7D">, <img src="https://latex.codecogs.com/png.latex?%5Cce%7BH_%7B2%7DCS%7D"></td>
+</tr>
+<tr class="odd">
+<td>5 atoms</td>
+<td><img src="https://latex.codecogs.com/png.latex?%5Cce%7BCH_%7B2%7DNH%7D">, <img src="https://latex.codecogs.com/png.latex?%5Cce%7Bc-C_%7B3%7DH_%7B2%7D%7D">, <img src="https://latex.codecogs.com/png.latex?%5Cce%7Bl-C_%7B3%7DH_%7B2%7D%7D">, <img src="https://latex.codecogs.com/png.latex?%5Cce%7BH_%7B2%7DCCN%7D">, <img src="https://latex.codecogs.com/png.latex?%5Cce%7BH_%7B2%7DCCO%7D">, <img src="https://latex.codecogs.com/png.latex?%5Cce%7BC_%7B4%7DH%7D">, <img src="https://latex.codecogs.com/png.latex?%5Cce%7BHC_%7B3%7DN%7D"></td>
+</tr>
+<tr class="even">
+<td>6 atoms</td>
+<td><img src="https://latex.codecogs.com/png.latex?%5Cce%7BCH_%7B3%7DOH%7D">, <img src="https://latex.codecogs.com/png.latex?%5Cce%7BCH_%7B3%7DCN%7D">, <img src="https://latex.codecogs.com/png.latex?%5Cce%7BNH_%7B2%7DCHO%7D"></td>
+</tr>
+<tr class="odd">
+<td>7 atoms</td>
+<td><img src="https://latex.codecogs.com/png.latex?%5Cce%7BCH_%7B3%7DNH_%7B2%7D%7D">, <img src="https://latex.codecogs.com/png.latex?%5Cce%7BCH_%7B3%7DC_%7B2%7DH%7D">, <img src="https://latex.codecogs.com/png.latex?%5Cce%7BCH_%7B3%7DCHO%7D"></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+</div>
+
+
+
+
+<div id="quarto-appendix" class="default"><section id="footnotes" class="footnotes footnotes-end-of-document"><h2 class="anchored quarto-appendix-heading">Footnotes</h2>
+
+<ol>
+<li id="fn1"><p><strong>On a Beam of Light: A Story of Albert Einstein</strong>, a picture book on the life of <em>Albert Einstein</em> by <em>Vladimir Radunsky</em>.↩︎</p></li>
+<li id="fn2"><p><strong>Electromagnetic extraction of energy from Kerr black holes</strong>, <em>Blandford, R. D. and Znajek, R. L., Mon. Not. R. astr. Soc. (1977) 179, 433-456</em>: In this germinal paper, the authors proposed, for the first time, a mechanism that could extract energy from the rotation of black holes, and explain the mysterious mechanism behind the emission of jets by active galactic nuclei.↩︎</p></li>
+<li id="fn3"><p><strong>An ALMA Early Science survey of molecular absorption lines toward PKS 1830 − 211</strong>, <em>Muller, S., et al., A&amp;A 566, A112 (2014)</em>: This was the second (and latest) survey for molecules towards <strong>PKS 1830-211</strong>, using the <strong>Atacama Large Millimetre Array</strong> (<strong>ALMA</strong>). The count of extragalactic detections was raised to <strong>42</strong>, from a previous record of <strong>34</strong> detections. This made <strong>PKS 1830-211</strong> the extragalactic source with the <strong>largest</strong> number of detected molecules.↩︎</p></li>
+</ol>
+</section></div> ]]></description>
+  <category>Chemistry</category>
+  <category>Astronomy</category>
+  <category>Astrochemistry</category>
+  <guid>https://astrogewgaw.com/blog/posts/blazar_chemistry/</guid>
+  <pubDate>Sun, 02 Aug 2020 00:00:00 GMT</pubDate>
+  <media:content url="https://astrogewgaw.com/blog/posts/blazar_chemistry/pix/featured.jpg" medium="image" type="image/jpeg" height="138" width="144"/>
+</item>
+<item>
+  <title>The Shivering Universe</title>
+  <dc:creator>Ujjwal Panda</dc:creator>
+  <link>https://astrogewgaw.com/blog/posts/shivering_universe/</link>
+  <description><![CDATA[ 
+
+
+
+
+<div style="text-align: justify">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://astrogewgaw.com/blog/posts/shivering_universe/pix/featured.jpg" class="preview-image img-fluid figure-img"></p>
+<figcaption>A <strong>pulsar timing array</strong>, or <strong>PTA</strong>.</figcaption>
+</figure>
+</div>
+<p>On the morning of September 14th, 2015, two LIGO observatories, one in Hanford and the other in Livingston, detected the gravitational waves from the merger of two massive black holes. Labelled GW150914 (the numbers correspond to the date of discovery), this detection changed the face of astronomy forever. No longer were astronomers dependent on electromagnetic radiation to peer into the mysteries of the cosmos. Now, they could feel it shiver, as neutron stars, black holes and galaxies merged, tore each other apart and became one. Soon, scientists realised that they could use the very Universe itself as an interferometer, for it had already given us the tools: pulsars. Recall that pulsars are characterised by their period, <img src="https://latex.codecogs.com/png.latex?%5Cmathbf%7BP%7D"> and period derivative, <img src="https://latex.codecogs.com/png.latex?%5Cmathbf%7B%5Cdot%20P%7D">, which we plot in a <img src="https://latex.codecogs.com/png.latex?%5Cmathbf%7BP%20-%20%5Cdot%20P%7D"> diagram. Pulsars with low <img src="https://latex.codecogs.com/png.latex?%5Cmathbf%7BP%7D"> and <img src="https://latex.codecogs.com/png.latex?%5Cmathbf%7B%5Cdot%20P%7D"> are known as <strong>millisecond pulsars</strong> (<strong>MSPs</strong>); due to the low values of both parameters, they are very <em>stable</em> rotators, with their spin having the same precision as atomic clocks. In other words, pulsars are clocks! But how do we use these (very precise) clocks to detect gravitational waves?</p>
+<blockquote class="blockquote">
+<p>pulsar timing – n.&nbsp;the unambiguous accounting of each and every rotation of a neutron star</p>
+</blockquote>
+<p>Pulsars are detected through their radio emission; each time their beam(s) crosses the line of sight between them and Earth, our radio telescopes detect a pulse. But often, these pulses are buried in noise; those random wiggles that you often see in real data (or the black and white freckles on the TV screen when the cable is out). And to recover the pulse, the data is often cut into segments of time equal to the pulsar period, and then added together; this process (if you read my previous articles) is known as folding. After folding, we have an average profile of the pulse; if the pulsar is a clock, this is our tick, heard back on Earth. We hear the ticks, make a model that can replicate those ticks and then predict the arrivals of later ticks, hoping that we have maintained <strong>phase connection</strong> (more on that in a minute). This is the process of pulsar timing; we are trying to account for every rotation the neutron star makes. The model we created is called a timing solution; the more data we have, the better this model will be. But I have glossed over something very important: what is meant by “<strong><em>phase connection</em></strong>“?</p>
+<p>Lets think of a real-life example of phase connection: you are preparing for an exam. You have not slept the whole night and are barely keeping up with what’s going on in the book. Suddenly, you fall asleep and then wake up after a while, frantic, looking for your phone as if your life depended on it so that you can check the time. Why is that? When you were awake, you could account for the passing of every minute as you studied; think of those minutes as the rotations, the ticks of the pulsar. When you suddenly slept and woke up, you lost track of time; in other words, you lost phase connection! You could no longer account for every minute. For all you knew, you might have missed the test itself! That’s what phase connection implies: are you still in step with the ticks? Did you miss any? If everything goes as it should, you probably didn’t, and your timing solution is good to go.</p>
+<div id="cell-fig-avg-profs" class="cell" data-execution_count="1">
+<div class="cell-output cell-output-display">
+<div id="fig-avg-profs" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-avg-profs-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="https://astrogewgaw.com/blog/posts/shivering_universe/index_files/figure-html/fig-avg-profs-output-1.png" width="589" height="567" class="figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-avg-profs-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;1: The average profile of PSR J1915+1606, at a frequency of <img src="https://latex.codecogs.com/png.latex?%5Cnu%20=%201560"> MHz. PSR J1916+1606 is the famous Hulse-Taylor. Data taken from <a href="http://www.epta.eu.org/epndb"><strong>the EPN’s Database of Pulsar Profiles</strong></a>.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>Each tick you hear is known as a <strong>time-of-arrival</strong> (<strong>TOA</strong>) measurement. But if you actually want to time a pulsar, you would want to be present at the pulsar’s location itself. Why is that? If you recall, the <em>interstellar medium</em> (ISM), being a plasma, <em>disperses</em> the pulsar signal, adding to your problems. The pulsar itself could be moving (particularly since most MSPs are in binary systems). And the Earth moves around the Sun, and the Sun moves around the galaxy and so on. All these movements (and dispersion) add time delays to your TOAs. That is, you don’t really hear the tick when you should; it is a little late and, for a clock that is supposed to be as precise as an atomic clock, even a few micro- or milliseconds of delay is bad. TOAs are, after all, merely proxies for what you actually want to measure: the passage of time of a single, fixed point on a neutron star.</p>
+<p>To convert your proxies into what you really want, you calculate and get rid of each of those time delays, one by one. In the end, what you obtain is a <strong>residual</strong>: (your prediction of the tick) – (when the tick actually arrived). These timing residuals should, ideally, be like <em>white noise</em>: completely random, with amplitudes that are independent of frequency (what is known as a <em>flat</em> power spectrum). If you messed up, your residuals would look very different, as the figure below shoaws.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://astrogewgaw.com/blog/posts/shivering_universe/pix/Residual_Mistakes.png" class="img-fluid figure-img"></p>
+<figcaption>While the timing residual at the top represents a good timing solution, the other show patterns characteristic of errors introduced through: 1. period derivative (also called spin down rate), 2. RA and DEC (the coordinates of the pulsar in space), 3. Proper motion of the pulsar and 4. A planet of the same size and mass as Mars orbiting the pulsar. Taken from the Essential Radio Astronomy course hosted by the National Radio Astronomy Observatory (NRAO) here.</figcaption>
+</figure>
+</div>
+<p>Timing models can be very precise, with values that are good to up 10s of decimal places (see below). But I have still not answered the second question: how do you use these ultra-precise clocks to detect ripples in space-time? Think of an <em>interferometer</em>, like LIGO. It can be thought of as a two-way timing device: you send out a light beam along one arm, it comes back, and you time it. If it took longer than expected of light, the space must have stretched in between, and you have detected a gravitational wave. Of course it is more complicated than it sounds: instead of using a clock to time it, another light beam, sent out in a perpendicular direction is used. When they meet, they interfere destructively at the “dark port“. If a gravitational wave passes through, each of the arms would alternatively be stretched and compressed (while one arm stretches, the other compresses). They would no longer arrive at the same times as before, and would interfere constructively. You will see flickers of light at the “dark port” and declare that you have detected a gravitational wave.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://astrogewgaw.com/blog/posts/shivering_universe/pix/Timing_Solution.jpg" class="img-fluid figure-img"></p>
+<figcaption>Timing solution for PSR J1614-2230. Taken from the Essential Radio Astronomy course hosted by the National Radio Astronomy Observatory (NRAO) here.</figcaption>
+</figure>
+</div>
+<p>But with pulsars, you use it as a one-way timing device: the pulsar sends out a pulse, and you time it. If it arrived at the right time (according to your timing model), then there is nothing. But if the pulse is late, you may have detected a gravitational wave. This is the principle behind the construction of a <strong>Pulsar Timing Array</strong>, or <strong>PTA</strong>: use many pulsars, time them and build their timing models. After you have got the timing models, you compare all the residuals with one another. But what are you looking for? If a gravitational wave did pass your pulsars in the PTA, you would see a <em>correlation</em> (or <em>anti-correlation</em>); in other words, you would see that the residuals all vary in either the <em>same</em> way, or in the exactly <em>opposite</em> way. If you see that, you may have detected gravitational waves. This correlation-anti-correlation signature you are looking for is known as the <strong>Hellings and Down curve</strong> and is shown below. It gives you the expected correlation (negative values imply an anti-correlation) between a pair of pulsars based on the angle between them. You calculate this for all the pulsar pairs in your PTA.</p>
+<div id="cell-fig-hellings-down" class="cell" data-execution_count="2">
+<div class="cell-output cell-output-stderr">
+<pre><code>/home/upanda/conda/lib/python3.11/site-packages/proplot/figure.py:469: MatplotlibDeprecationWarning: savefig() got unexpected keyword argument "facecolor" which is no longer supported as of 3.3 and will become an error two minor releases later
+  return func(self, *args, **kwargs)
+/home/upanda/conda/lib/python3.11/site-packages/proplot/figure.py:469: MatplotlibDeprecationWarning: savefig() got unexpected keyword argument "edgecolor" which is no longer supported as of 3.3 and will become an error two minor releases later
+  return func(self, *args, **kwargs)
+/home/upanda/conda/lib/python3.11/site-packages/proplot/figure.py:469: MatplotlibDeprecationWarning: savefig() got unexpected keyword argument "orientation" which is no longer supported as of 3.3 and will become an error two minor releases later
+  return func(self, *args, **kwargs)
+/home/upanda/conda/lib/python3.11/site-packages/proplot/figure.py:469: MatplotlibDeprecationWarning: savefig() got unexpected keyword argument "bbox_inches_restore" which is no longer supported as of 3.3 and will become an error two minor releases later
+  return func(self, *args, **kwargs)</code></pre>
+</div>
+<div class="cell-output cell-output-display">
+<div id="fig-hellings-down" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-hellings-down-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="https://astrogewgaw.com/blog/posts/shivering_universe/index_files/figure-html/fig-hellings-down-output-2.png" width="743" height="714" class="figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-hellings-down-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;2: The <strong>Hellings-Down curve</strong> that you expect for the expected correlated response of a pair of pulsars in your PTA. <img src="https://latex.codecogs.com/png.latex?%5Czeta"> is the angle between the two different pulsars with respect to Earth, and <img src="https://latex.codecogs.com/png.latex?%5Cchi(%5Czeta)"> is the expected correlation between their residuals that you expect.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>If you have been following all the arguments up till now, you may have noticed another thing I have glossed over: I did not tell you where the gravitational waves are coming from. Are they from black hole mergers? Neutron star mergers? Or something else entirely? The PTA, as it turns out, is the wrong kind of “instrument” to detect the kind of mergers detected by LIGO. What it is really detecting is the merger of entire galaxies. As galaxies merge, so do the <strong>supermassive black holes</strong> (<strong>SMBHs</strong>) at their centres, and any other, smaller black holes (inside the galaxies) may merge too. The whole event gives out quite a lot of ripples. Since there are about a 100 billion galaxies in the Universe, and we expect one to merge every 10 billion years, we expect 10 mergers per year. We can estimate, using this rate, that the number of mergers of supermassive black holes would be of the order of a <em>trillion</em> (1 with twelve zeros after it). All of these mergers, happening randomly all over the universe, form a background of ripples that is ever present. This is what the PTAs are out to detect, since their observation times are of the order of several weeks to several years, and the frequency of these ripples is of the order of a few nano- to micro-Hertz (frequency = <img src="https://latex.codecogs.com/png.latex?%5Cmathbf%7Bf%20%5Csim%20%5Cfrac%7B1%7D%7B1%20%5C,%20week%7D%20%5C,%20-%20%5C,%20%5Cfrac%7B1%7D%7B1%20%5C,%20yr%7D%20%5Capprox%2010%5E%7B-6%7D%20-%2010%5E%7B-9%7D%7D"> Hz).</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://astrogewgaw.com/blog/posts/shivering_universe/pix/GW_Freq_Range.png" class="img-fluid figure-img"></p>
+<figcaption>The frequency spectrum of gravitational waves and the sensitivity of the detectors plotted in terms of the characteristic strain. The Advance LIGO is on the right (at longer frequencies of 10 – 100 Hz), while IPTA is on the left. Taken from Timothy Pennucci’s presentation on Pulsar Timing at IPTA 2019, available here.</figcaption>
+</figure>
+</div>
+<p>The <strong>International Pulsar Timing Array</strong> (<strong>IPTA</strong>) comprises of radio telescopes from 10 countries (including the GMRT and Ooty Telescope arrays from India) that are detecting and timing as many MSPs as they can get their hands on. The IPTA has several country-specific chapters: the <strong>European Pulsar Timing Array</strong> (<strong>EPTA</strong>), the <strong>North American Nanohertz Observatory for Gravitational Waves</strong> (<strong>NANOGrav</strong>), and the <strong>Parkes Pulsar Timing Array</strong> (<strong>PPTA</strong>) as well as the emerging efforts like the <strong>Indian Pulsar Timing Array</strong> (<strong>InPTA</strong>), <strong>South African Pulsar Timing Array</strong> and the <strong>Chinese Pulsar Timing Array</strong>. The IPTA represents the growing trend in the scientific community of international collaborations (examples of other such collaborations are LIGO, ITER (International Thermonuclear Experimental Reactor), the TMT (Thirty Meter Telescope) and others). Such collaborations help scientists accomplish greater goals in lesser time than they could on their own. It also ensures that, in a time where more and more disciplines are crossing over one another, scientists across fields can help each other out. Additionally, in these politically troubled times, it also fosters friendly relations between different countries.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://astrogewgaw.com/blog/posts/shivering_universe/pix/IPTA_Map.png" class="img-fluid figure-img"></p>
+<figcaption>The IPTA Consortium. Taken from the NANOGrav@Github page here.</figcaption>
+</figure>
+</div>
+<p>While they are still waiting for detections, they have slowly pulled the noose on the limits of the gravitational wave amplitudes that they could have detected but didn’t, using their 11-year dataset. This constraints models of galaxy evolution and galactic mergers. And PTAs can give out a lot of unexpected secondary science, from detecting variations in the solar wind to helping in navigation of space missions. Look out for news on detections (or no detections, which would be a surprising result in itself) by the year <em>2022</em>, when the IPTA datasets will cover their expected signal range.</p>
+<p>Meanwhile, the Universe shivers.</p>
+<section id="references-and-further-reading" class="level2">
+<h2 class="anchored" data-anchor-id="references-and-further-reading">References and Further Reading:</h2>
+<ol type="1">
+<li><strong>Pulsar timing arrays: the promise of gravitational wave detection</strong>, <em>Lommen, A., Rep.&nbsp;Prog. Phys., 78, 124901 (2015)</em>: A review of PTAs and their potential for detecting gravitational waves by Andrea Lommen.</li>
+<li><strong>The NANOGrav 11 yr Data Set: Solar Wind Sounding through Pulsar Timing</strong>, <em>Madison, D. R., et. al., ApJ, 872, 150 (2019)</em>: An analysis of the NANOGrav 11 yr Data Set to study variations in solar wind. Pulsars are accurate probes for the electron density of the ISM, through the time delays introduced by dispersion. Thus, a study of the timing residuals can tell you a lot about variations of electron density, including those caused by the solar wind.</li>
+<li><strong>Upper Limits on the Isotropic Gravitational Radiation Background From Pulsar Timing Analysis</strong>, <em>Hellings, R. W. and Downs, G. S., ApJ, 265: L39-L42 (1983)</em>: The original paper where the Hellings and Downs curve was first presented.</li>
+<li><strong>Discovery of a Pulsar in a Binary System</strong>, <em>Hulse, R. A. and Taylor, J. H., ApJ, 195: L51-53 (1975)</em> and <strong>A New Test Of General Relativity: Gravitational Radiation and the Binary Pulsar PSR 1913+16</strong>, <em>Taylor, J. H. and Weisberg, J. M., ApJ, 253: 908-920 (1982)</em>: The original discovery and analysis papers for the Hulse-Taylor binary system, where study of the gradual decline of the orbit period of the system through the timing residual of the pulsar provided the first indirect confirmation of gravitational waves. The predictions of General Relativity for, and observations of, the orbital period decline matched to unprecedented accuracy, leading to Hulse and Taylor winning the Nobel Prize in Physics in 1993.</li>
+<li>The <strong>IPTA 2019</strong> lectures are available <a href="https://github.com/ipta/ipta-2019-workshop/tree/master/lectures">here</a>.</li>
+<li>Also check out the <strong>Gravitational Wave Calculator</strong> <a href="http://gravcalc.org">here</a>, where you can populate the Universe with your own supermassive black holes and simulate the residuals you will get from a PTA.</li>
+</ol>
+</section>
+</div>
+
+
+
+ ]]></description>
+  <category>Physics</category>
+  <category>Pulsars</category>
+  <category>Radio Astronomy</category>
+  <category>Gravitational Waves</category>
+  <guid>https://astrogewgaw.com/blog/posts/shivering_universe/</guid>
+  <pubDate>Fri, 17 Jul 2020 00:00:00 GMT</pubDate>
+  <media:content url="https://astrogewgaw.com/blog/posts/shivering_universe/pix/featured.jpg" medium="image" type="image/jpeg"/>
+</item>
+<item>
+  <title>Of Demons, Engines and Erasers</title>
+  <dc:creator>Ujjwal Panda</dc:creator>
+  <link>https://astrogewgaw.com/blog/posts/demons/</link>
+  <description><![CDATA[ 
+
+
+
+
+<div style="text-align: justify">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://astrogewgaw.com/blog/posts/demons/pix/featured.jpg" class="preview-image img-fluid figure-img"></p>
+<figcaption>An old illustration of the <strong>Maxwell’s demon</strong> at work.</figcaption>
+</figure>
+</div>
+<p>In all of science, nothing is as discouraging and hopeless as the <strong>Second Law of Thermodynamics</strong>. The law simply states that, for an <strong>isolated system</strong> (a system that exchanges no mass or energy with it’s surroundings), disorder must <em>increase</em>. Our machines heat up and break down, our coffees grow colder, and, soon enough, everything is averaged out to pure, random molecular motions. It is no wonder that physicists have been trying to evade the Second Law, inventing more and more outrageous scenarios that could violate it. Most of these scenarios involve the notion of a <strong>perpetual motion machine</strong> of the <strong>second kind</strong> (“<em>of the second kind</em>” means that it violates the Second Law; “<em>of the first kind</em>” would be a machine that violates the <strong>First Law</strong>, the <strong>conservation of energy</strong>!). It can convert the heat in a system directly to work, going on forever, without any need for a power source. Even <strong>James Clerk Maxwell</strong> was guilty of inventing one <sup>1</sup>, a “<em>demon</em>” that exploited the limitations of the Second Law.</p>
+<p>To see what hell this demon can unleash, consider a box of gas divided into two compartments. Maxwell imagined a tiny, intelligent being that operates a trapdoor in the partition separating the two compartments and has the power to observe the single atoms of the gas. It would then move the trapdoor (which is assumed to move without any friction) in such a manner that “fast” molecules from the right compartment went left, and “slow” molecules from the left compartment went right. Eventually, the left compartment would have only fast molecules and the right compartment would have only slow ones. Since heat is just molecular motion, the left compartment is now hotter than the colder one. In other words, the demon transferred heat from a <em>colder</em> body (the right compartment) to a <em>hotter</em> body (the left compartment): it has successfully reversed the flow of heat and openly flouted the Second Law! In this demon’s hell, you freeze even as the flames blaze hotter!</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://astrogewgaw.com/blog/posts/demons/pix/Maxwell_Demon.png" class="img-fluid figure-img"></p>
+<figcaption>Maxwell’s demon and our box of gas at his mercy!</figcaption>
+</figure>
+</div>
+<section id="maxwell-boltzmann-and-entropy" class="level2">
+<h2 class="anchored" data-anchor-id="maxwell-boltzmann-and-entropy">Maxwell, Boltzmann and Entropy</h2>
+<p>When Maxwell unleashed his demon upon us, he was thinking of the limitations posed by the <em>statistical</em> interpretation of the Second Law, an interpretation we owe to <strong>Ludwig Boltzmann</strong>. Physicists quantify disorder in a variable known as the <strong>entropy</strong> of a system: for an isolated system, this entropy is meant to always <em>increase</em> with time. Boltzmann related the entropy to the number of <strong>microstates</strong>, <img src="https://latex.codecogs.com/png.latex?W">, of a system: <img src="https://latex.codecogs.com/png.latex?S%20=%20k%20%5C,%20%5C,%20ln(W)">, where <img src="https://latex.codecogs.com/png.latex?ln"> is the natural logarithm and <img src="https://latex.codecogs.com/png.latex?k"> is the <strong>Boltzmann constant</strong>, a proportionality factor that, interestingly, Boltzmann himself never used! This famous formula is now inscribed on his tombstone.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://astrogewgaw.com/blog/posts/demons/pix/Maxwell_Boltzmann.jpg" class="img-fluid figure-img"></p>
+<figcaption><strong>Left</strong>: James Clerk Maxwell and <strong>Right</strong>: Ludwig Boltzmann.</figcaption>
+</figure>
+</div>
+<p>What is a <strong>microstate</strong>? It is the number of <em>all</em> possible combinations of the <em>positions</em> and <em>velocities</em> of <em>all</em> the molecules in the system (such as our box of gas) that leads to a particular <em>temperature</em> and <em>pressure</em>. The more disorder in a system, the more such combinations will correspond to a single point in the <img src="https://latex.codecogs.com/png.latex?P%E2%80%93T"> plane (<img src="https://latex.codecogs.com/png.latex?P"> is the pressure and <img src="https://latex.codecogs.com/png.latex?T"> is the temperature of the system).</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://astrogewgaw.com/blog/posts/demons/pix/Boltzmann_Tombstone.jpeg" class="img-fluid figure-img"></p>
+<figcaption>The equation <img src="https://latex.codecogs.com/png.latex?S%20=%20k%20%5C,%20%5C,%20ln(W)"> engraved on Boltzmann’s tombstone in Vienna Central Cemetery.</figcaption>
+</figure>
+</div>
+<p>With Boltzmann’s approach, the picture physicists had of the Second Law changed considerably: it was no longer a <em>must</em> that the Second law hold, but only more <em>probable</em> that if one started from a state of <em>more</em> order, one would eventually reach states of <em>lesser</em> and <em>lesser</em> order. To ensure that the Second Law applied to our Universe, one would need to have a <em>very</em> ordered initial state (the <strong>Big Bang</strong> itself). And even then, there was still a non-zero probability that the Second Law could be violated (as first realised by <strong>Poincaré</strong>), although, as Boltzmann pointed out, the time one would have to wait for such an event would be much longer than the <em>age of the Universe</em>! So if you wait long enough, you can see your coffee boil up on it’s own. You just have to wait for a billion billion (<img src="https://latex.codecogs.com/png.latex?10%5E%7B18%7D">) years! <sup>2</sup></p>
+<p><strong>Leo Szilard</strong>, in 1929 <sup>3</sup>, decided to put our clever hellion to work on an imaginary machine which is now known as a <strong>Szilard engine</strong>. It’s a closed box, with a movable partition in the centre and a frictionless piston at each end. There is only one gas molecule inside. The demon notes which side the molecule is on. If it’s on the left side, it slides in the piston on the right and removes the partition. The molecule collides with the piston and pushes it back. It then resets the partition and repeats the process all over again. Our demon has, once again, violated the Second Law, by converting the random motion of the molecule (that is, <strong>heat</strong>) into the piston’s orderly slide (that is, <strong>work</strong>). In other words, a <em>perpetual motion machine</em>.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://astrogewgaw.com/blog/posts/demons/pix/Szilard_Engine.png" class="img-fluid figure-img"></p>
+<figcaption>A cartoon depicting one cycle of the Szilard Engine.</figcaption>
+</figure>
+</div>
+<p>Or is it?</p>
+<p>In order to classify the engine as a perpetual motion machine, the demon must not use any energy from outside. In other words, the Szilard Engine must remain an <em>isolated system</em>. Careful analysis shows that all moving parts of the engine can be made to use vanishingly small amounts of energy, if operated slowly enough. Even observing the position of the molecule requires no energy. But our demon has to have a record of which side the molecule is on: in other words, he has some form of a <em>memory</em>, where he stores the current position of the molecule during each cycle of the engine. In other words, our demon stores some <strong>information</strong> about the molecule.</p>
+<p>But what is <strong>information</strong>? A rather intuitive answer would be “<em>what we don’t already know</em>”. If someone told you that the Earth revolved around the Sun, you will learn nothing new: the message has no information content at all. But if someone told you the state of the stock market tomorrow, that would be very valuable information indeed, and possibly make you quite rich! To quantify the notion of such information content, <strong>Claude Shannon</strong> introduced the concept of the <strong>information entropy</strong> <sup>4</sup>, <img src="https://latex.codecogs.com/png.latex?%5Cmathcal%7BH%7D">, inspired by the entropy that was already well known in thermodynamics. Consider storing a bit of information: in other words, storing information in a system that can take on <em>two</em> states – up/down, left/right, magnetised/unmagnetised (like our hard disks). A bit can be either 0 or 1, with equal probability, and the information entropy associated with it is <img src="https://latex.codecogs.com/png.latex?%5Cmathcal%7BH%7D%20=%20ln(2)">. Our little rascal also needs only one bit to store the position of the molecule: 0 if it’s on the left, 1 if it’s on the right. The demon would observe the molecule, store a bit of information, use it to move the piston, and then erase that bit and start again.</p>
+<p>Enter <strong>Landauer</strong>: in 1961, <strong>Rolf Landauer</strong> showed <sup>5</sup> that, while acquiring and storing information may not cost us any energy, <em>erasing</em> information does cost us something, since it is <em>logically irreversible</em>. When erasing information, we go from a particular state of the device to an empty slate; to go back, we need information about what state the device was in, which we no longer have, since we threw it away. In other words, information erasure is <em>not reversible</em>: we cannot “<em>unerase</em>” it. Landauer showed that a physical system that stores a bit must consume atleast <img src="https://latex.codecogs.com/png.latex?kT%20ln(2)"> amount of energy. This is now known as <strong>Landauer’s erasure principle</strong>.</p>
+<p>In 1982, <strong>Charles Bennett</strong>, using the work of Landauer, proceeded to resolve the paradox of Maxwell’s demon <sup>6</sup>. Since our engine has two states, when it completes a cycle it reduces its entropy by <img src="https://latex.codecogs.com/png.latex?S%20=%20k%20ln(2)"> (because it has two states, i.e., <img src="https://latex.codecogs.com/png.latex?W%20=%202">; notice that, since <img src="https://latex.codecogs.com/png.latex?%5Cmathcal%7BH%7D%20=%20ln(2)">, <img src="https://latex.codecogs.com/png.latex?S%20=%20k%20%5Cmathcal%7BH%7D">. This is not a coincidence; <img src="https://latex.codecogs.com/png.latex?%5Cmathcal%7BH%7D"> and <img src="https://latex.codecogs.com/png.latex?S"> are the same, except for a factor of <img src="https://latex.codecogs.com/png.latex?k">). The energy it produces, then, is <img src="https://latex.codecogs.com/png.latex?k%20%5C%5C,%20T%20%5C%5C,%20%5C%5C,%20ln(2)">. Bennett demonstrated that the amount of energy our little demon produces is always equal to, or lesser than, the amount of energy it has to consume to erase his one bit. Thus, it can never actually produce any energy; it has to use all of it to erase the bit he has stored, and start over, like Sisyphus. The Second Law lives on!</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://astrogewgaw.com/blog/posts/demons/pix/Sisyphus.jpg" class="img-fluid figure-img"></p>
+<figcaption>The myth of Sisyphus: he moves the boulder from the bottom of the mountain to the top, only to have the boulder reappear at the bottom, so that he may start over.</figcaption>
+</figure>
+</div>
+<p>For years, Maxwell’s demon has remained in the realm of wild imagination and theory. Rapid technological progress has enabled us, however, to manipulate individual atoms and molecules, and rigorously study Maxwell’s demon in the laboratory. <strong>David Leigh</strong> and colleagues at the <strong>University of Edinburgh</strong> <sup>7</sup> realised a chemical version of Maxwell’s demon using a <strong>rotaxane</strong> molecule. A rotaxane molecule consists of a molecular “<em>wheel</em>” threaded onto an “<em>axle</em>”. The “<em>axle</em>” has a kink in it in the form of <strong>stilbene</strong> (two benzene rings linked together by a double bond; see it’s structure <strong>below</strong>). Stilbene has two isomers: <strong>E</strong> and <strong>Z</strong>. In the E-isomer, the benzene rings are on opposite sides; in the Z-isomer, they are on the same side. Converting the E-isomer to the Z-isomer <em>undoes</em> the kink and allows the “wheel” to pass through to the other side; that is, stilbene is our “<em>gate</em>”. At both ends of the “axle”, we have two groups that can bind the <strong>crown ether</strong> (which is the “<em>wheel</em>”): <strong>dibenzylammonium</strong> (<strong>dba</strong>) and <strong>monobenzylammonium</strong> (<strong>mba</strong>). Both groups bind to the “<em>wheel</em>” with similar strengths and act as our <em>left</em> and <em>right</em> compartments; since dba binds to the “wheel” a little more strongly, it is our left compartment, and mba is the right one.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://astrogewgaw.com/blog/posts/demons/pix/Stilbene.jpg" class="img-fluid figure-img"></p>
+<figcaption><strong>Above</strong>: Z-stilbene and <strong>Below</strong>: E-stilbene.</figcaption>
+</figure>
+</div>
+<p>To open and close the gate, we use two compounds: <strong>benzophenone</strong> and <strong>benzil</strong>. When the solution is irradiated with light at <strong>350 nm</strong> wavelength, benzil <em>stabilises</em> stilbene so that an Z:E ratio of <strong>82:18</strong> is reached; while benzophenone does the opposite, stabilising stilbene such that the Z:E ratio skews to <strong>55:45</strong>. Benzophenone has the added advantage that it could successfully be incorporated in the structure of the “wheel” itself. Thus, when the solution (which has 100% E-isomer, i.e., all gates are <strong>closed</strong>) is irradiated for <img src="https://latex.codecogs.com/png.latex?%5Csim"> 25 minutes, the dba:mba ratio goes from <strong>100:0</strong> to <strong>65:35</strong>, as benzophenone opens the gates in some of the rotaxane molecules. After the addition of an equivalent of benzil, the dba:mba ratio has dropped further to <strong>58:42</strong>. After adding about 5 equivalents of benzil, all gates close (the Z:E ratio goes from <strong>66:34</strong> to <strong>80:20</strong>) but the dba:mba ratio has been flipped to <strong>45:55</strong>. Thus, about a <em>third</em> of all the “wheels” in the solution have, through random motions, shifted from the left to the right compartment (see the figure below); it can be shown that this move lowers the entropy of the system.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://astrogewgaw.com/blog/posts/demons/pix/Molecular_Racket.png" class="img-fluid figure-img"></p>
+<figcaption><strong>A</strong>. Transfer of the “wheel” (in pink) across the “axle”. <strong>ET</strong> refers to electron transfer and <strong><img src="https://latex.codecogs.com/png.latex?%5Cmathbf%7Bh%20%5Cnu%7D"></strong> denote photons. See text for details. <strong>B</strong>. Cartoon illustration of the operation of our nanomachine in <strong>A</strong>. in terms of Maxwell’s demon. Taken from <strong>6</strong>.</figcaption>
+</figure>
+</div>
+<p>Just as in Maxwell’s thought experiment, the subtle cost of energy has to be paid through the transfer of information. While, in practice, the conversion of photonic energy to heat occurs in many places during the operation of our nanomachine, most of these heat losses could be theoretically eliminated by changing some detail or the other in the design of the experiment. The only part of the mechanism where there is an <em>unavoidable</em> heat loss is during the <em>opening</em> and <em>closing</em> of the “gate” by benzophenone. When our “gate” is excited, the transition to the higher energy state occurs <em>without</em> any change in the structure of the molecule. This fact, known as the <strong>Franck-Condon principle</strong>, is a consequence of the motion of the electrons in the molecule being <em>faster</em> than the motion of the heavier nuclei. After such a “<em>vertical</em>” transition, the molecule relaxes to a “<em>perpendicular</em>” state, which is intermediate between the E- and Z-isomers; it then further rearranges itself into the final Z or E product. Both these processes (the relaxation to the perpendicular state and the subsequent rearrangement) require <em>dissipation</em> of energy as <strong>heat</strong>. This process erases the information about the wheel’s probable location from the memory of our “demon”, in agreement with the resolution of the paradox of Maxwell’s demon that we just discussed. There are many other ways Maxwell’s demon and the Szilard Engine have been realised in the lab; see <sup>8</sup>.</p>
+<p>Maxwell’s little thought experiment has had numerous consequences for thermodynamics, statistical mechanics and information theory. As our processors grow smaller and smaller in size, we are slowly reaching the thermodynamic limit placed by Landauer: soon, computer scientitsts and electronic engineers may have to face the demon again, and win. The demon has even showed up in the study of quantum computers, nanomachines (molecules that can carry out mechanical operations, such as those of a motor; rotaxane is one such molecule), biology (our cells can be considered as machines with the DNA acting as memory!) and even cosmology (the cosmological arrow of time and the “heat death” of the Universe; see <sup>9</sup>). In spite of being alive for more than 150 years, Maxwell’s demon is still alive and well, and continues to inspire scientists across all disciplines.</p>
+</section>
+</div>
+
+
+
+
+<div id="quarto-appendix" class="default"><section id="footnotes" class="footnotes footnotes-end-of-document"><h2 class="anchored quarto-appendix-heading">Footnotes</h2>
+
+<ol>
+<li id="fn1"><p><strong>Theory of Heat</strong>, Maxwell, J. C. (1867, Fourth Edition): This is the first time that Maxwell presented his demon in a public presentation. Earlier mentions can be found in his letters to P. Tait.↩︎</p></li>
+<li id="fn2"><p>For a scientific biography of Boltzmann with excellent discussions of the history and physics of statistical mechanics, do check out: <strong>Ludwig Boltzmann – The Man Who Trusted Atoms</strong>, Cercignani, C., Oxford University Press (1998, First Edition).↩︎</p></li>
+<li id="fn3"><p><strong>On The Decrease Of Entropy In A Thermodynamic System By Intervention Of Intelligent Beings</strong> (translated from the original German version: <strong><em>Uber die Enfropieverminderung in einem thermodynamischen System bei Eingriffen intelligenter Wesen which appeared in the Zeitschrift fur Physik</em></strong>, 53, 840-856 (1929), by Anatol Rapoport and Mechthilde Knoller), Szilard, L.: This is where Leo Szilard first presented his hypothetical engine, and established one fo the earliest connnections between information and entropy.↩︎</p></li>
+<li id="fn4"><p><strong>The Mathematical Theory of Communication</strong>, U. Illinois Press (1963), Shannon, C. E., Weaver, W.: One of the first presentations on the information theory, where Shannon introduced the concept of the information entropy .↩︎</p></li>
+<li id="fn5"><p><strong>Irreversibility and Heat Generation in the Computing Process</strong>, Landauer, R., IBM Journal of Research and Development, 3, 183-191 (1961): Landauer’s presentation of his erasure principle, where he establishes that the erasure of information is logically irreversible and then shows that every such process releases energy of the order of in the form of heat.↩︎</p></li>
+<li id="fn6"><p><strong>The Thermodynamics of Communication – a review</strong>, Bennett, C. H., Int. J. Theor. Phys. 21, 905 (1982): The resolution of the Maxwell’s demon paradox by Charles H. Bennett.↩︎</p></li>
+<li id="fn7"><p><strong>A Molecular Information Racket</strong>, Serreli, V., et al., Nature 445, 523 (2007): The implementation of Maxwell’s demon using a rotaxane, a molecular nanomachine.↩︎</p></li>
+<li id="fn8"><p>Other implementations of Maxwell’s demon also exist. See: <strong>Comprehensive Control Of Atomic Motion</strong>, Raizen, M. G., Science 324, 1403 (2009); <strong>Experimental Demonstration Of Information-To-Energy Conversion And Validation Of The Generalized Jarzynski Equality</strong>, Toyabe S., et al., Nat. Phys. 6, 988 (2010).↩︎</p></li>
+<li id="fn9"><p>For some excellent discussions of entropy and it’s relation to the cosmological arrow of time, you could go through two excellent works by the famous cosmologist, Roger Penrose (a close collaborator of Stephen Hawking): <strong>Emperor’s New Mind</strong>, Penrose, R., Penguin Books (1991); <strong>Cycles of Time</strong>, Penrose, R., The Bodley Head (2010).↩︎</p></li>
+</ol>
+</section></div> ]]></description>
+  <category>Chemistry</category>
+  <category>Thermodynamics</category>
+  <category>Information Theory</category>
+  <category>Statistical Mechanics</category>
+  <guid>https://astrogewgaw.com/blog/posts/demons/</guid>
+  <pubDate>Tue, 30 Jun 2020 00:00:00 GMT</pubDate>
+  <media:content url="https://astrogewgaw.com/blog/posts/demons/pix/featured.jpg" medium="image" type="image/jpeg" height="72" width="144"/>
+</item>
+<item>
+  <title>Life on Titan</title>
+  <dc:creator>Ujjwal Panda</dc:creator>
+  <link>https://astrogewgaw.com/blog/posts/titan/</link>
+  <description><![CDATA[ 
+
+
+
+
+<div style="text-align: justify">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://astrogewgaw.com/blog/posts/titan/pix/featured.jpg" class="preview-image img-fluid figure-img"></p>
+<figcaption>A natural color view of the <strong>northern</strong>, <strong>sunlit</strong> side of <strong>Titan</strong>, constructed from images taken by the <strong>Cassini spacecraft</strong>. <br> Image Credit: <strong>NASA</strong>/<strong>JPL-Caltech</strong>/<strong>Space Science Institute</strong></figcaption>
+</figure>
+</div>
+<div style="text-align: justify">
+<p>The solar system is a hostile place. Venus has clouds of sulphuric acid and temperatures high enough to melt lead. The storms on Jupiter are as big as several Earths and of such ferocity that it would put our hurricanes to shame. Dust storms on Mars can cover the whole planet. On Triton, pink snowfall slowly descends upon the surface; it is nitrogen, frozen solid. And yet, astrobiologists dream of life everywhere: in the clouds of Venus, in the dead riverbeds of Mars, in the plumes of Enceladus and in the sub-surface ocean of Europa. One of the most promising places is <a href="https://en.wikipedia.org/wiki/Titan_(moon)"><strong>Titan</strong></a>. It has lakes of liquid methane. It has a dense atmosphere, so dense in fact that human being could <strong><em>fly with strap-on wings</em></strong>! Accompanying all this is a rich atmospheric and surface chemistry. It even rains on Titan. Droplets of methane and ethane slowly float to the surface, forming a soft drizzle. A lot of details about this chemistry were revealed through <a href="https://en.wikipedia.org/wiki/Cassini%E2%80%93Huygens">Cassini and the Huygens probe</a> that it dropped through Titan’s atmosphere, onto it’s surface. The measurements of their instruments revealed a diverse library of molecules.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://astrogewgaw.com/blog/posts/titan/pix/titan_peer_through.jpg" class="img-fluid figure-img"></p>
+<figcaption>This composite image shows an infrared view of Saturn’s moon, <strong>Titan</strong>, from <strong>Cassini</strong>, acquired during the mission’s “T-114” flyby on November 13, 2015. At <strong>visible</strong> avelengths, this view would show only Titan’s hazy atmosphere, but <strong>near-infrared</strong> wavelengths allow Cassini’s vision to penetrate Titan’s haze and reveal the moon’s surface. The view features the parallel, dark, dune-filled regions named <strong>Fensal</strong> (to the <strong>north</strong>) and <strong>Aztlan</strong> (to the <strong>south</strong>), which form the shape of a sideways letter <strong>H</strong>. <br> Image Credit: <strong>NASA</strong>/<strong>JPL</strong>/<strong>University of Arizona</strong>/<strong>University of Idaho</strong>.</figcaption>
+</figure>
+</div>
+<p>But could these molecules lead to life? Titan has thus become a testing ground for astrobiologists: it could provide them with a blueprint for how nature could go towards the formation of more and more complex molecules (like amino acids and DNA, but not neccesarily) that would eventually lead to life, without liquid water or oxygen, at very low temperatures (90 - 94 K), and with timescales as long as the age of the solar system.</p>
+<p>The first question that we should ask is this: what could possibly stop Titan from making more complex molecules? The answer is simple: low thermal energy. Sunlight could act as a simple source of energy and power photochemistry in the atmosphere. This produces acetylene, hydrogen cyanide and hydrogen which are all very reactive and could drive reactions on the surface that are exothermic (that is, reactions that release heat). This could support the metabolism of methanogenic forms of life (that is, life that use methane as an energy source). But if we are dreaming of finding bacteria on Titan, we are missing an essential ingredient: <strong>cell membranes</strong>.</p>
+<p><strong>Cell membranes</strong> are thought to be essential for life, even for life on other planets, because there are supposed to protect the molecular machinery inside the organism that powers its metabolism. It also selectively screens nutrients from the outside, enable communication between different cells, and allows waste disposal. This is a simple extrapolation from observations of living systems on Earth, that rely on membranes formed of two layers of lipids, a.k.a. fat molecules. These are known as <a href="https://en.wikipedia.org/wiki/Phospholipid"><strong>phospholipids</strong></a> (fat molecules with a <strong>phosphorus</strong> head group). However, these kind of membranes cannot form on Titan, becuase it lacks water and oxygen (which helped form them here on Earth).</p>
+<p>In 1957, <strong>Oparin</strong> suggested for the first time that collodial droplets and could be precursors to cells (this is <em>still</em> being investigated). In 2015, <strong>Stevenson et al.</strong><sup>1</sup> suggested, in a seminal paper, that <strong>azotosomes</strong>, small molecules with a <strong>nitrogen</strong>, instead of a phosphorus, head group, could form be a simple and widely available ingredient for cell membranes on Titan. Simulations predicted that <a href="https://en.wikipedia.org/wiki/Acrylonitrile"><strong>acrylonitrile</strong></a> (<strong><img src="https://latex.codecogs.com/png.latex?%5Cmathbf%7BC_2%20H_3%20CN%7D"></strong>) would form cell membranes of a similar elasticity as the lipid bilayers do here on Earth. These models also predicted that the structure of the membrane would be <strong>kinetically persistent</strong>; that is, it would not react with anything at a rate fast enough to matter, which implies that, if formed, it would survive at the lowe temperatures of Titan.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://astrogewgaw.com/blog/posts/titan/pix/membranes.jpg" class="img-fluid figure-img"></p>
+<figcaption><strong>Membranes on different worlds?</strong>. <strong>Left</strong>: Model of a <strong>phosphatidylethanolamine bilayer</strong>, one main component of the inner <strong>bacterial membrane</strong>. Right: An <strong>azotosome membrane</strong>, a theoretical structure made from <strong>acrylonitrile</strong> that exhibits an inverted polarity compared to normal lipid bilayers. Azotosome membranes have been suggested to allow for cell-like vesicles in cryogenic (<strong>90 K</strong>) hydrocarbon liquids that are present on Saturn’s moon <strong>Titan</strong>. Taken from <strong>2</strong>.</figcaption>
+</figure>
+</div>
+<p>2 years after this prediction, the <a href="https://www.almaobservatory.org/en/home/"><strong>Atacama Large Millimetre Array</strong> (<strong>ALMA</strong>)</a> discovered large amounts of acrylonitrile on Titan. The data suggested that enough of it was avai;able on Titan to form 10 million cell membranes per cubic centimetre in Titan’s sea, <strong>Ligeia Mare</strong>. So we know that the building blocks for these cell membranes are available, and, if formed, they will survive. But how will they form? And how do cell membranes form in general?</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://astrogewgaw.com/blog/posts/titan/pix/ligeia_mare.jpg" class="img-fluid figure-img"></p>
+<figcaption><strong>Ligeia Mare</strong>, shown here in a false-color <strong>Cassini</strong> image, is the <strong>second largest</strong> known body of liquid on Saturn’s moon, <strong>Titan</strong>. It is filled with liquid hydrocarbons, such as <strong>ethane</strong> and <strong>methane</strong>, and is one of the many seas and lakes that bejewel Titan’s north polar region. Dark areas (<strong>low-radar return</strong>) are colored <strong>black</strong>, while bright regions (<strong>high-radar return</strong>) are colored <strong>yellow</strong> to white. <br> Image Credit: <strong>NASA</strong>/<strong>JPL-Caltech</strong>/<strong>ASI</strong>/<strong>Cornell</strong>.</figcaption>
+</figure>
+</div>
+<p>Let’s think of an analogy: <strong>soap bubbles</strong>! Soaps is formed from molecules that look a lot like the molecules that form cell membranes: a long carbon chain, with a polar group on top. The polar group (usually a <em>sodium</em> or <em>potassium</em> ion) lets the soap dissolve in water, while the long carbon chain lets the soap mingle with dirt and oil. The soap is, thus, a perfect diplomat: it convinces dirt/oil and water to dissolve in each other. It does this by forming structures known as <strong>micelles</strong>. These form by themselves (in a process known, appropriately, as <strong>self-assembly</strong>) after the amount of soap exceeds a certain concentration. These are spherical shells of soap molecules, with the long carbon chains on the inside and the polar groups on the outside. These form around dirt particles and oil droplets, trapping them in a cage like structure. The outer layer of polar groups allows them to dissolve in water, and thus soap washes off the dirt and oil from your hands.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://astrogewgaw.com/blog/posts/titan/pix/soap_bubbles.jpg" class="img-fluid figure-img"></p>
+<figcaption>A <strong>soap bubble</strong>. The surface of a soap bubble is formed from layers of <strong>micelles</strong>, which self-assemble when the amount of soap exceeds a critical concentration.</figcaption>
+</figure>
+</div>
+<p>Cell membranes can self-assemble as well. The only difference between them and micelles (apart from the choice of building blocks) is that cell membranes are made up of two layers, <em>both</em> of which have their polar groups on the outside, like a sandwhich. This happens because cell membranes here on Earth primarily formed in our oceans, which are composed of <em>water</em>, a <em>polar</em> solvent. However, on Titan, the lakes and seas are composed of liquid methane, which is an organic, <em>non-polar</em> solvent. Thus, our azotosome cell membranes have the <strong>opposite</strong> polarity, with the non-polar groups on the <em>outside</em>. So, if we want bacteria on Titan, we need these cell membranes to <em>self-assemble</em>. But can they do so?</p>
+<p>That is the question that <strong>H. Sandström</strong> and <strong>M. Rahm</strong> set out answer<sup>2</sup>. They decided to simulate these azotosome cell membranes through quantum mechanical calculations. If we wish to have them self-assemble, they should be more stable than if these molecules crystallised into an ice-like solid. They used the popular <strong>density functional theory</strong> (or, <strong>DFT</strong>) method to carry out their simulations. This method is preferred for large molecules or group of molecules (such as cell membranes, proteins, and DNA/RNA), because of the lower computational times. While doing their calculations, they also took into account the presence of the methane sea. This sea can stabilise the azotosome membranes through interactions known as <strong>dispersion interactions</strong>. These interactions occur between non-polar molecules (which lack electric charge) - the molecules induce deformations in the electron clouds of the other molecule, which leads to a dispersal of charge and formation of a fleeting <strong>dipole moment</strong>. These induced charges can attract one another and enable the formation of complex structures.</p>
+<p>They found that the cell membranes were unstable with respect to one of the crystalline phases of acrylonitrile, by about <strong>8000 J per mole</strong>. This energy difference may seem small, but it the energy required to place <em>one</em> monomer into the cell membrane. If we calculate how much energy would be required for a 1000 monomers to self-assemble into a cell membrane, the energy difference would be <strong>8 billion Joules per mole</strong>! It looks like acrylonitrile would be frozen solid rather than forming cell membranes!</p>
+<p>But does life on Titan <em>require</em> cell membranes? Our “<em>lipids-first</em>” or “<em>cells-first</em>” hypotheses of life were drawn from our experiences on Earth. Assuming that these experiences will hold on other planets or moons in our Solar System, or even in exoplanets beyond, may be a horrible fallacy. Looking for life in the Universe may require us to expand our horizons, and to go beyond our experience into the land of imagination. Life on Titan is no different. Are cell membranes even <em>required</em> for life on Titan? They may not be, for, at the low temperatures of Titan:</p>
+<ol type="1">
+<li><p>Life would probably be in a solid state. Thus, there is no risk of it dissolving into the liquid methane ocean, which is what it would have needed a cell membrane for.</p></li>
+<li><p>Biomolecules would be immobile, which means that the organisms would have to rely on small energetic molecules, like hydrogen, ethane or hydrogen cyanide, to diffuse through to them. Cell membranes coud come in the way of this diffusion and restrict their food source. It would also hinder the disposal of watsre, like methane or nitrogen.</p></li>
+<li><p>Only reactions with a small barrier height can occur, and these reactions cannot damage any macromolecules that may form. Thus, a cell membrane’s protection may not be required.</p></li>
+</ol>
+<p>Of course, this is all speculation. It is up to future astrobiologists to dream up more outrageous and plausible scenarios for what kind of life could exist on Titan, and for missions, like the <a href="https://en.wikipedia.org/wiki/Dragonfly_(spacecraft)">Dragonfly spacecraft</a>, to verify whether life actually exists there.</p>
+<p>Will we find <em>aliens</em> on Titan? Maybe, but not the kind you think :alien: !</p>
+<section id="references-and-further-reading" class="level2">
+<h2 class="anchored" data-anchor-id="references-and-further-reading">References and Further Reading</h2>
+</section>
+</div>
+</div>
+
+
+
+
+<div id="quarto-appendix" class="default"><section id="footnotes" class="footnotes footnotes-end-of-document"><h2 class="anchored quarto-appendix-heading">Footnotes</h2>
+
+<ol>
+<li id="fn1"><p><strong><em>Membrane alternatives in worlds without oxygen: Creation of an azotosome</em></strong>, J. Stevenson, P. Clancy, J. Lunine, Sci. Adv. 1, e1400067 (2015). You can find it <a href="https://advances.sciencemag.org/content/1/1/e1400067">here</a>.↩︎</p></li>
+<li id="fn2"><p><strong><em>Can polarity-inverted membranes self-assemble on Titan?</em></strong>, H. Sandström and M. Rahm, Sci. Adv. 6, eaax0272 (2020). You can find it <a href="https://advances.sciencemag.org/content/6/4/eaax0272">here</a>.↩︎</p></li>
+</ol>
+</section></div> ]]></description>
+  <category>Biology</category>
+  <category>Chemistry</category>
+  <category>Astronomy</category>
+  <category>Astrobiology</category>
+  <category>Astrochemistry</category>
+  <guid>https://astrogewgaw.com/blog/posts/titan/</guid>
+  <pubDate>Tue, 19 May 2020 00:00:00 GMT</pubDate>
+  <media:content url="https://astrogewgaw.com/blog/posts/titan/pix/featured.jpg" medium="image" type="image/jpeg" height="135" width="144"/>
+</item>
+</channel>
+</rss>
