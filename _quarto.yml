@@ -22,7 +22,7 @@ website:
       - icon: rss
         href: index.xml
       - text: CV
-        href: https://astrogewgaw.com/files/CV.pdf
+        href: https://astrogewgaw.com/cv.html
   search:
     type: overlay
     location: navbar
